@@ -1,3 +1,5 @@
+@font-face{font-family:"Inter";src:url(/assets/fonts/inter.woff2) format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
+@font-face{font-family:"Sora";src:url(/assets/fonts/sora.woff2) format("woff2");font-weight:100 800;font-style:normal;font-display:swap}
 /* My AI Agent Army — site styles */
 :root{
   --bg:#f6f7fc; --surface:#ffffff; --surface-2:#eef0fa; --ink:#121733; --ink-2:#3d4566; --muted:#626a8a; --line:#e2e5f1;
@@ -607,3 +609,55 @@ body.navopen .rv,body.navopen .fac-mob{display:none}
 .draft{background:#fff;border:1px solid var(--line,#e2e5f1);border-radius:12px;padding:16px 18px;min-width:0}
 .draft pre{white-space:pre-wrap;font:14px/1.55 var(--f-ui,inherit);margin:8px 0 0;color:var(--ink-2)}
 .draft .to{font-size:.82rem;color:var(--muted)}
+
+/* ---------- Dec 2026 additions ---------- */
+.ftr__g{grid-template-columns:1.35fr 1fr 1fr 1fr 1fr}
+@media (max-width:1000px){.ftr__g{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.ftr__g{grid-template-columns:1fr 1fr}.ftr__g>div:first-child{grid-column:1/-1}}
+.ftr li a{display:inline-block;padding:3px 0}
+.ftr__bot a{color:var(--ink-2)}
+.nav__menu{max-height:calc(100vh - 110px);overflow-y:auto}
+.phero--form .hero__grid{grid-template-columns:1.05fr .95fr;align-items:start}
+.phero--form .form{padding:22px}
+.phero--form .form label{margin-top:9px}
+.form textarea.short{min-height:76px}
+.form [aria-invalid]{border-color:#dc2626;box-shadow:0 0 0 3px #fee2e2}
+.agree{display:flex;gap:10px;align-items:flex-start;margin-top:12px}
+.form .agree input{width:22px;height:22px;flex:0 0 22px;margin:0;padding:0;accent-color:var(--indigo)}
+.form .agree label{margin:0;font:400 .82rem/1.45 var(--f-ui);color:var(--ink-2)}
+.form__msg a{color:inherit;font-weight:700}
+.pricebar{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}
+.pricebar span{background:#fff;border:1px solid var(--line);border-radius:var(--r-sm);padding:10px 14px;font-size:.92rem;color:var(--ink-2);box-shadow:var(--sh-1)}
+.pricebar b{font:700 1.2rem/1.2 var(--f-d);color:var(--ink);display:block}
+.herobot{display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-top:22px;font-size:.94rem;color:var(--ink-2)}
+.herobot .mbot{width:44px;height:52px}
+.only-m{display:none}
+.formband{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips a{background:#fff;border:1px solid #cfd0f7;border-radius:8px;padding:10px 12px;font:600 .9rem/1 var(--f-ui);text-decoration:none;color:var(--indigo-d)}
+.chips a:hover{border-color:var(--indigo)}
+.btn--ghost:focus-visible,.btn--primary:focus-visible,.chips a:focus-visible,summary:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid #ff5a3c;outline-offset:2px}
+.orc{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:var(--sh-2);margin:26px 0}
+.orc__p{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}
+.orc__g{display:grid;grid-template-columns:1fr 1.1fr;gap:32px}
+.orc label{display:block;font:600 .88rem/1.3 var(--f-ui);margin:10px 0 5px}
+.orc__i{position:relative}.orc__i span{position:absolute;left:13px;top:12px;color:var(--muted)}
+.orc input,.orc select{width:100%;padding:12px 13px;border:1px solid #d8dbea;border-radius:10px;font:500 1rem var(--f-ui);background:#fbfbfe;color:var(--ink)}
+.orc__i input{padding-left:28px}
+.orc__w{font:700 1.45rem/1.25 var(--f-d);color:var(--ink)}
+.orc__b{display:grid;grid-template-columns:44px 1fr auto;gap:12px;align-items:center;margin:12px 0}
+.orc__b i{height:26px;background:#f0f1f8;border-radius:6px;overflow:hidden}
+.orc__b b{display:block;height:100%;border-radius:0 6px 6px 0;transition:width .4s}
+.orc__b .r{background:linear-gradient(90deg,#ff8a73,#ff5a3c)}.orc__b .o{background:linear-gradient(90deg,#2dd4bf,#0d9488)}
+.orc__n{color:var(--ink-2);margin:14px 0 18px}
+@media (max-width:900px){.phero--form .hero__grid,.formband,.orc__g{grid-template-columns:minmax(0,1fr);gap:24px}.only-m{display:inline-flex}.only-d{display:none}}
+@media (max-width:560px){.phero--form{padding-top:26px}.phero--form h1{font-size:1.9rem}.orc{padding:16px}.btn{white-space:normal;text-align:center}}
+@media (prefers-reduced-motion:reduce){.orc__b b{transition:none}}
+.prose code{overflow-wrap:anywhere;background:#eef0fa;border-radius:5px;padding:2px 5px;font-size:.88em}
+.form__h{font-size:1.25rem;margin:0 0 4px}
+/* final audit */
+@media (max-width:1060px){.nav__menu{max-height:none;overflow:visible}.nav__menu a{min-height:44px}.nav>a,.nav__dd>button{min-height:46px}}
+@media (max-width:900px){.orc__r{order:-1;border-bottom:1px solid var(--line);padding-bottom:16px}}
+.tbl--wide{min-width:820px}
+.tbl small{color:var(--muted)}
+.cta-band p a{color:#fff}

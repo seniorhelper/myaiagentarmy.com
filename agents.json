@@ -1,0 +1,640 @@
+{
+ "name": "My AI Agent Army agent catalog",
+ "provider": "My AI Agent Army by Eye To Ad Media",
+ "url": "https://www.myaiagentarmy.com/",
+ "updated": "2026-12-21",
+ "currency": "USD",
+ "price_note": "Starting prices. own = one-time build; monthly + setup = Subscribe-to-Own (2-4 year term, Agent Care included, buyout option). Deployment is scoped after the Agent Blueprint. Usage is billed at cost or runs on the client's accounts.",
+ "agent_blueprint_usd": 750,
+ "agent_care_from_usd_per_month": 99,
+ "custom_builds_from_usd": {
+  "single_workflow": 4000,
+  "multi_step": 7500,
+  "multi_agent": 15000
+ },
+ "contact": {
+  "phone": "+1-800-481-8638",
+  "form": "https://www.myaiagentarmy.com/contact/"
+ },
+ "agents": [
+  {
+   "id": "ai-receptionist",
+   "name": "AI Receptionist",
+   "squad": "receptionist",
+   "tier": "specialist",
+   "job": "Answers your business line, handles routine questions, books appointments and texts you a recap.",
+   "built_and_tested": false,
+   "price": {
+    "own": 3500,
+    "monthly": 299,
+    "setup": 1000
+   },
+   "page": "https://www.myaiagentarmy.com/agents/receptionist/"
+  },
+  {
+   "id": "after-hours",
+   "name": "After-Hours Answering Agent",
+   "squad": "receptionist",
+   "tier": "scout",
+   "job": "Covers nights, weekends and lunch so no caller hits a dead voicemail.",
+   "built_and_tested": false,
+   "price": {
+    "own": 1500,
+    "monthly": 149,
+    "setup": 500
+   },
+   "page": "https://www.myaiagentarmy.com/agents/receptionist/"
+  },
+  {
+   "id": "appointment-setter",
+   "name": "Appointment Setter",
+   "squad": "receptionist",
+   "tier": "specialist",
+   "job": "Finds open times on your calendar, books, confirms and reminds.",
+   "built_and_tested": false,
+   "price": {
+    "own": 3500,
+    "monthly": 299,
+    "setup": 1000
+   },
+   "page": "https://www.myaiagentarmy.com/agents/receptionist/"
+  },
+  {
+   "id": "support-answerer",
+   "name": "Support Answer Agent",
+   "squad": "customer-service",
+   "tier": "scout",
+   "job": "Answers common customer questions from a knowledge base you approve.",
+   "built_and_tested": false,
+   "price": {
+    "own": 1500,
+    "monthly": 149,
+    "setup": 500
+   },
+   "page": "https://www.myaiagentarmy.com/agents/customer-service/"
+  },
+  {
+   "id": "ticket-triage",
+   "name": "Ticket Triage Agent",
+   "squad": "customer-service",
+   "tier": "scout",
+   "job": "Reads incoming requests, tags urgency and routes each one to the right person.",
+   "built_and_tested": false,
+   "price": {
+    "own": 1500,
+    "monthly": 149,
+    "setup": 500
+   },
+   "page": "https://www.myaiagentarmy.com/agents/customer-service/"
+  },
+  {
+   "id": "order-status",
+   "name": "Order Status Agent",
+   "squad": "customer-service",
+   "tier": "scout",
+   "job": "Looks up orders and shipping so customers get answers without waiting.",
+   "built_and_tested": false,
+   "price": {
+    "own": 1500,
+    "monthly": 149,
+    "setup": 500
+   },
+   "page": "https://www.myaiagentarmy.com/agents/customer-service/"
+  },
+  {
+   "id": "returns",
+   "name": "Returns & Exchanges Agent",
+   "squad": "customer-service",
+   "tier": "specialist",
+   "job": "Walks customers through your return policy and prepares the paperwork for approval.",
+   "built_and_tested": false,
+   "price": {
+    "own": 3500,
+    "monthly": 299,
+    "setup": 1000
+   },
+   "page": "https://www.myaiagentarmy.com/agents/customer-service/"
+  },
+  {
+   "id": "lead-responder",
+   "name": "Speed-to-Lead Responder",
+   "squad": "sales",
+   "tier": "specialist",
+   "job": "Drafts a personal reply to every new web, form and lead-platform lead within minutes, day or night.",
+   "built_and_tested": true,
+   "price": {
+    "own": 3500,
+    "monthly": 299,
+    "setup": 1000
+   },
+   "page": "https://www.myaiagentarmy.com/agents/speed-to-lead/",
+   "sample_output": "https://www.myaiagentarmy.com/samples/lead-responder/"
+  },
+  {
+   "id": "follow-up",
+   "name": "Follow-Up Agent",
+   "squad": "sales",
+   "tier": "specialist",
+   "job": "Keeps every open quote and lead warm with timely, on-brand follow-ups.",
+   "built_and_tested": false,
+   "price": {
+    "own": 3500,
+    "monthly": 299,
+    "setup": 1000
+   },
+   "page": "https://www.myaiagentarmy.com/agents/sales/"
+  },
+  {
+   "id": "reactivation",
+   "name": "Customer Reactivation Agent",
+   "squad": "sales",
+   "tier": "specialist",
+   "job": "Finds past customers who are due for service and drafts a personal check-in with a real reason to call.",
+   "built_and_tested": true,
+   "price": {
+    "own": 3500,
+    "monthly": 299,
+    "setup": 1000
+   },
+   "page": "https://www.myaiagentarmy.com/agents/customer-reactivation/",
+   "sample_output": "https://www.myaiagentarmy.com/samples/reactivation/"
+  },
+  {
+   "id": "quote-drafter",
+   "name": "Quote Drafting Agent",
+   "squad": "sales",
+   "tier": "specialist",
+   "job": "Turns notes and price lists into ready-to-review quotes and proposals.",
+   "built_and_tested": false,
+   "price": {
+    "own": 3500,
+    "monthly": 299,
+    "setup": 1000
+   },
+   "page": "https://www.myaiagentarmy.com/agents/sales/"
+  },
+  {
+   "id": "crm-updater",
+   "name": "CRM Hygiene Agent",
+   "squad": "sales",
+   "tier": "scout",
+   "job": "Logs calls, cleans duplicates and keeps your pipeline up to date.",
+   "built_and_tested": false,
+   "price": {
+    "own": 1500,
+    "monthly": 149,
+    "setup": 500
+   },
+   "page": "https://www.myaiagentarmy.com/agents/sales/"
+  },
+  {
+   "id": "lead-researcher",
+   "name": "Lead Research Agent",
+   "squad": "sales",
+   "tier": "scout",
+   "job": "Researches prospects and companies before you pick up the phone.",
+   "built_and_tested": false,
+   "price": {
+    "own": 1500,
+    "monthly": 149,
+    "setup": 500
+   },
+   "page": "https://www.myaiagentarmy.com/agents/sales/"
+  },
+  {
+   "id": "content-drafter",
+   "name": "Content Drafting Agent",
+   "squad": "marketing",
+   "tier": "specialist",
+   "job": "Drafts blogs, emails and pages in your voice for you to approve.",
+   "built_and_tested": false,
+   "price": {
+    "own": 3500,
+    "monthly": 299,
+    "setup": 1000
+   },
+   "page": "https://www.myaiagentarmy.com/agents/marketing/"
+  },
+  {
+   "id": "social-poster",
+   "name": "Social Posting Agent",
+   "squad": "marketing",
+   "tier": "scout",
+   "job": "Plans, drafts and schedules social posts on a steady rhythm.",
+   "built_and_tested": false,
+   "price": {
+    "own": 1500,
+    "monthly": 149,
+    "setup": 500
+   },
+   "page": "https://www.myaiagentarmy.com/agents/marketing/"
+  },
+  {
+   "id": "gbp-poster",
+   "name": "Google Business Profile Agent",
+   "squad": "marketing",
+   "tier": "scout",
+   "job": "Keeps your Google Business Profile active with fresh, approved posts.",
+   "built_and_tested": true,
+   "price": {
+    "own": 1500,
+    "monthly": 149,
+    "setup": 500
+   },
+   "page": "https://www.myaiagentarmy.com/agents/google-business-profile/",
+   "sample_output": "https://www.myaiagentarmy.com/samples/gbp-poster/"
+  },
+  {
+   "id": "review-requester",
+   "name": "Review Request Agent",
+   "squad": "marketing",
+   "tier": "scout",
+   "job": "Asks every finished customer for an honest Google review, with no incentives and one gentle follow-up.",
+   "built_and_tested": true,
+   "price": {
+    "own": 1500,
+    "monthly": 149,
+    "setup": 500
+   },
+   "page": "https://www.myaiagentarmy.com/agents/review-request/",
+   "sample_output": "https://www.myaiagentarmy.com/samples/review-requester/"
+  },
+  {
+   "id": "review-responder",
+   "name": "Review Reply Agent",
+   "squad": "marketing",
+   "tier": "scout",
+   "job": "Drafts thoughtful replies to every review for you to approve.",
+   "built_and_tested": false,
+   "price": {
+    "own": 1500,
+    "monthly": 149,
+    "setup": 500
+   },
+   "page": "https://www.myaiagentarmy.com/agents/marketing/"
+  },
+  {
+   "id": "seo-monitor",
+   "name": "Site Health Agent",
+   "squad": "marketing",
+   "tier": "scout",
+   "job": "Crawls your site for broken links, missing titles and slow pages, and reports what changed since last week.",
+   "built_and_tested": true,
+   "price": {
+    "own": 1500,
+    "monthly": 149,
+    "setup": 500
+   },
+   "page": "https://www.myaiagentarmy.com/agents/marketing/",
+   "sample_output": "https://www.myaiagentarmy.com/samples/site-health/"
+  },
+  {
+   "id": "agent-ready",
+   "name": "Agent-Ready Auditor",
+   "squad": "marketing",
+   "tier": "specialist",
+   "job": "Scores how ready your business is for AI assistants that search and book for customers, then writes the fixes.",
+   "built_and_tested": true,
+   "price": {
+    "own": 3500,
+    "monthly": 299,
+    "setup": 1000
+   },
+   "page": "https://www.myaiagentarmy.com/agents/agent-ready-audit/",
+   "sample_output": "https://www.myaiagentarmy.com/samples/agent-ready-auditor/"
+  },
+  {
+   "id": "ai-visibility",
+   "name": "AI Visibility Agent",
+   "squad": "marketing",
+   "tier": "specialist",
+   "job": "Tracks whether AI assistants recommend you for buyer questions, and which competitors they name instead.",
+   "built_and_tested": true,
+   "price": {
+    "own": 3500,
+    "monthly": 299,
+    "setup": 1000
+   },
+   "page": "https://www.myaiagentarmy.com/agents/marketing/",
+   "sample_output": "https://www.myaiagentarmy.com/samples/ai-visibility/"
+  },
+  {
+   "id": "listing-check",
+   "name": "Listing Consistency Agent",
+   "squad": "marketing",
+   "tier": "scout",
+   "job": "Checks your name, address, phone and hours across Google, Yelp, Facebook and other listings.",
+   "built_and_tested": true,
+   "price": {
+    "own": 1500,
+    "monthly": 149,
+    "setup": 500
+   },
+   "page": "https://www.myaiagentarmy.com/agents/marketing/",
+   "sample_output": "https://www.myaiagentarmy.com/samples/listing-consistency/"
+  },
+  {
+   "id": "content-repurposer",
+   "name": "Content Repurposer",
+   "squad": "marketing",
+   "tier": "specialist",
+   "job": "Turns one article into a week of posts, a newsletter blurb, FAQs and a video script.",
+   "built_and_tested": true,
+   "price": {
+    "own": 3500,
+    "monthly": 299,
+    "setup": 1000
+   },
+   "page": "https://www.myaiagentarmy.com/agents/marketing/",
+   "sample_output": "https://www.myaiagentarmy.com/samples/content-repurposer/"
+  },
+  {
+   "id": "scheduler",
+   "name": "Scheduling & Dispatch Agent",
+   "squad": "operations",
+   "tier": "specialist",
+   "job": "Builds and reshuffles the schedule when jobs, people or weather change.",
+   "built_and_tested": false,
+   "price": {
+    "own": 3500,
+    "monthly": 299,
+    "setup": 1000
+   },
+   "page": "https://www.myaiagentarmy.com/agents/operations/"
+  },
+  {
+   "id": "inbox-triage",
+   "name": "Inbox Triage Agent",
+   "squad": "operations",
+   "tier": "scout",
+   "job": "Sorts the inbox, drafts replies and surfaces only what needs you.",
+   "built_and_tested": false,
+   "price": {
+    "own": 1500,
+    "monthly": 149,
+    "setup": 500
+   },
+   "page": "https://www.myaiagentarmy.com/agents/operations/"
+  },
+  {
+   "id": "doc-processor",
+   "name": "Document Intake Agent",
+   "squad": "operations",
+   "tier": "specialist",
+   "job": "Reads forms, PDFs and attachments and files the data where it belongs.",
+   "built_and_tested": false,
+   "price": {
+    "own": 3500,
+    "monthly": 299,
+    "setup": 1000
+   },
+   "page": "https://www.myaiagentarmy.com/agents/operations/"
+  },
+  {
+   "id": "inventory-watch",
+   "name": "Inventory Watch Agent",
+   "squad": "operations",
+   "tier": "scout",
+   "job": "Tracks stock levels and warns you before you run out.",
+   "built_and_tested": false,
+   "price": {
+    "own": 1500,
+    "monthly": 149,
+    "setup": 500
+   },
+   "page": "https://www.myaiagentarmy.com/agents/operations/"
+  },
+  {
+   "id": "reporting",
+   "name": "Daily Briefing Agent",
+   "squad": "operations",
+   "tier": "scout",
+   "job": "A morning email with your schedule, double bookings, new leads, customer issues and drafts waiting.",
+   "built_and_tested": true,
+   "price": {
+    "own": 1500,
+    "monthly": 149,
+    "setup": 500
+   },
+   "page": "https://www.myaiagentarmy.com/agents/operations/",
+   "sample_output": "https://www.myaiagentarmy.com/samples/daily-briefing/"
+  },
+  {
+   "id": "meeting-actions",
+   "name": "Meeting to Actions Agent",
+   "squad": "operations",
+   "tier": "specialist",
+   "job": "Turns meeting transcripts and notes into tasks with owners and due dates, plus a recap email.",
+   "built_and_tested": true,
+   "price": {
+    "own": 3500,
+    "monthly": 299,
+    "setup": 1000
+   },
+   "page": "https://www.myaiagentarmy.com/agents/operations/",
+   "sample_output": "https://www.myaiagentarmy.com/samples/meeting-to-actions/"
+  },
+  {
+   "id": "desktop-organizer",
+   "name": "Desktop Organizer",
+   "squad": "operations",
+   "tier": "scout",
+   "job": "Sorts a messy Desktop and Downloads folder. Moves files only after you approve the plan, and can undo.",
+   "built_and_tested": true,
+   "price": {
+    "own": 1500,
+    "monthly": 149,
+    "setup": 500
+   },
+   "page": "https://www.myaiagentarmy.com/agents/operations/",
+   "sample_output": "https://www.myaiagentarmy.com/samples/desktop-organizer/"
+  },
+  {
+   "id": "commander",
+   "name": "Commander Agent",
+   "squad": "operations",
+   "tier": "commander",
+   "job": "Watches every agent: missed runs, errors, approvals waiting and what was sent, in one daily digest.",
+   "built_and_tested": true,
+   "price": {
+    "own": 7500,
+    "monthly": 599,
+    "setup": 1500
+   },
+   "page": "https://www.myaiagentarmy.com/agents/operations/",
+   "sample_output": "https://www.myaiagentarmy.com/samples/commander/"
+  },
+  {
+   "id": "invoice-chaser",
+   "name": "Invoice Reminder Agent",
+   "squad": "admin-finance",
+   "tier": "scout",
+   "job": "Polite, escalating reminders on unpaid invoices, plus an aging report. Late or disputed ones go to you.",
+   "built_and_tested": true,
+   "price": {
+    "own": 1500,
+    "monthly": 149,
+    "setup": 500
+   },
+   "page": "https://www.myaiagentarmy.com/agents/invoice-reminder/",
+   "sample_output": "https://www.myaiagentarmy.com/samples/invoice-reminder/"
+  },
+  {
+   "id": "bookkeeping-prep",
+   "name": "P&L Builder Agent",
+   "squad": "admin-finance",
+   "tier": "specialist",
+   "job": "Turns bank and card exports into a categorized monthly profit and loss spreadsheet for your CPA.",
+   "built_and_tested": true,
+   "price": {
+    "own": 3500,
+    "monthly": 299,
+    "setup": 1000
+   },
+   "page": "https://www.myaiagentarmy.com/agents/profit-and-loss-builder/",
+   "sample_output": "https://www.myaiagentarmy.com/samples/pnl-builder/"
+  },
+  {
+   "id": "spend-leak",
+   "name": "Spend Leak Finder",
+   "squad": "admin-finance",
+   "tier": "specialist",
+   "job": "Finds price hikes, duplicate charges, overlapping tools and renewals coming up in your statements.",
+   "built_and_tested": true,
+   "price": {
+    "own": 3500,
+    "monthly": 299,
+    "setup": 1000
+   },
+   "page": "https://www.myaiagentarmy.com/agents/spend-leak-finder/",
+   "sample_output": "https://www.myaiagentarmy.com/samples/spend-leak-finder/"
+  },
+  {
+   "id": "renewal-watch",
+   "name": "Renewal Sentinel",
+   "squad": "admin-finance",
+   "tier": "specialist",
+   "job": "Watches domains, SSL certificates, licenses, insurance and contracts, with cancel-by dates.",
+   "built_and_tested": true,
+   "price": {
+    "own": 3500,
+    "monthly": 299,
+    "setup": 1000
+   },
+   "page": "https://www.myaiagentarmy.com/agents/renewal-sentinel/",
+   "sample_output": "https://www.myaiagentarmy.com/samples/renewal-sentinel/"
+  },
+  {
+   "id": "expense-sorter",
+   "name": "Receipt & Expense Agent",
+   "squad": "admin-finance",
+   "tier": "scout",
+   "job": "Collects receipts, matches them to expenses and flags gaps.",
+   "built_and_tested": false,
+   "price": {
+    "own": 1500,
+    "monthly": 149,
+    "setup": 500
+   },
+   "page": "https://www.myaiagentarmy.com/agents/admin-finance/"
+  },
+  {
+   "id": "hr-screener",
+   "name": "Applicant Screening Agent",
+   "squad": "admin-finance",
+   "tier": "specialist",
+   "job": "Organizes applications against criteria you set; people make every hiring decision.",
+   "built_and_tested": false,
+   "price": {
+    "own": 3500,
+    "monthly": 299,
+    "setup": 1000
+   },
+   "page": "https://www.myaiagentarmy.com/agents/admin-finance/"
+  },
+  {
+   "id": "onboarding",
+   "name": "Onboarding Agent",
+   "squad": "admin-finance",
+   "tier": "specialist",
+   "job": "Walks new hires and new clients through paperwork, accounts and first steps.",
+   "built_and_tested": false,
+   "price": {
+    "own": 3500,
+    "monthly": 299,
+    "setup": 1000
+   },
+   "page": "https://www.myaiagentarmy.com/agents/admin-finance/"
+  },
+  {
+   "id": "life-admin",
+   "name": "Life Admin Agent",
+   "squad": "life",
+   "tier": "scout",
+   "job": "Handles the personal to-do pile: forms, renewals, appointments and reminders.",
+   "built_and_tested": false,
+   "price": {
+    "own": 1500,
+    "monthly": 149,
+    "setup": 500
+   },
+   "page": "https://www.myaiagentarmy.com/for/your-life/"
+  },
+  {
+   "id": "travel-planner",
+   "name": "Travel Planning Agent",
+   "squad": "life",
+   "tier": "scout",
+   "job": "Researches trips, compares options and builds itineraries for your approval.",
+   "built_and_tested": false,
+   "price": {
+    "own": 1500,
+    "monthly": 149,
+    "setup": 500
+   },
+   "page": "https://www.myaiagentarmy.com/for/your-life/"
+  },
+  {
+   "id": "family-calendar",
+   "name": "Family Calendar Agent",
+   "squad": "life",
+   "tier": "scout",
+   "job": "Keeps practices, school events and family plans on one calendar.",
+   "built_and_tested": false,
+   "price": {
+    "own": 1500,
+    "monthly": 149,
+    "setup": 500
+   },
+   "page": "https://www.myaiagentarmy.com/for/your-life/"
+  },
+  {
+   "id": "bill-tracker",
+   "name": "Bill & Renewal Tracker",
+   "squad": "life",
+   "tier": "scout",
+   "job": "Tracks bills, subscriptions and renewals so nothing surprises you.",
+   "built_and_tested": false,
+   "price": {
+    "own": 1500,
+    "monthly": 149,
+    "setup": 500
+   },
+   "page": "https://www.myaiagentarmy.com/for/your-life/"
+  },
+  {
+   "id": "research-assistant",
+   "name": "Research Assistant",
+   "squad": "life",
+   "tier": "scout",
+   "job": "Digs into any question and hands back a short, sourced summary.",
+   "built_and_tested": false,
+   "price": {
+    "own": 1500,
+    "monthly": 149,
+    "setup": 500
+   },
+   "page": "https://www.myaiagentarmy.com/for/your-life/"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+Contact: https://www.myaiagentarmy.com/contact/
+Contact: tel:+1-800-481-8638
+Expires: 2027-12-20T00:00:00.000Z
+Preferred-Languages: en
+Canonical: https://www.myaiagentarmy.com/.well-known/security.txt

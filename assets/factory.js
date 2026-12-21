@@ -64,7 +64,7 @@ var BY={};CAT.forEach(function(r){BY[r[0]]=r});
 /* agents already built and tested in our agent suite */
 var READY={"lead-responder":1,"reactivation":1,"review-requester":1,"gbp-poster":1,"seo-monitor":1,"agent-ready":1,"ai-visibility":1,"listing-check":1,"content-repurposer":1,"reporting":1,"meeting-actions":1,"desktop-organizer":1,"commander":1,"invoice-chaser":1,"bookkeeping-prep":1,"spend-leak":1,"renewal-watch":1};M.READY=READY;
 var PRESETS=[
- ["Just one","AI Receptionist",{"ai-receptionist":1}],
+ ["Just one","Invoice Reminder",{"invoice-chaser":1}],
  ["Starter squad","3 agents",{"ai-receptionist":1,"lead-responder":1,"review-requester":1}],
  ["Front office","6 agents",{"ai-receptionist":1,"after-hours":1,"appointment-setter":1,"lead-responder":1,"follow-up":1,"inbox-triage":1}],
  ["Growth squad","11 agents",{"ai-receptionist":1,"after-hours":1,"appointment-setter":1,"lead-responder":1,"follow-up":1,"inbox-triage":1,"review-requester":1,"social-poster":1,"gbp-poster":1,"reporting":1,"commander":1}],
@@ -165,8 +165,8 @@ root.querySelector("#help").addEventListener("change",function(){help=this.value
 
 /* summary for the form */
 M.beforeSubmit=function(f){
-  var ta=f.querySelector('[name="Army"]');if(!ta)return;var c=calc(),lines=[];
-  var ln=f.querySelector('[name="Lane"]');if(ln)ln.value=lane==="custom"?"Custom-built":"Ready-made";
+  var ta=f.querySelector('[name="army"]');if(!ta)return;var c=calc(),lines=[];
+  var ln=f.querySelector('[name="lane"]');if(ln)ln.value=lane==="custom"?"Custom-built":"Ready-made";
   if(lane==="custom"){ta.value="Custom build: "+cscope.label+" ("+cscope.price+")\nSystems to connect: "+ctools;return;}
   CAT.forEach(function(r){if(q[r[0]])lines.push(q[r[0]]+" x "+r[1]+" ("+tierName(r[3])+")")});
   lines.push("Total agents: "+c.t);
@@ -194,10 +194,10 @@ function cest(){
 root.querySelectorAll(".cscope button").forEach(function(b){b.addEventListener("click",function(){root.querySelectorAll(".cscope button").forEach(function(x){x.setAttribute("aria-checked",String(x===b))});cscope={key:b.dataset.scope,label:b.querySelector("b").textContent,price:b.querySelector("em").textContent};cest();})});
 panes.custom.querySelectorAll(".seg button").forEach(function(b){b.addEventListener("click",function(){ctools=b.dataset.tools;panes.custom.querySelectorAll(".seg button").forEach(function(x){x.setAttribute("aria-pressed",String(x===b))});cest();})});
 /* restore / URL params */
-try{var sv=JSON.parse(localStorage.getItem("maa-army")||"null");if(sv&&sv.q){q=sv.q;model=sv.model||"own";help=sv.help||"dfy";}}catch(err){}
+try{var sv=JSON.parse(localStorage.getItem("maa-army")||"null");if(sv&&sv.q&&typeof sv.q==="object"){var tt=0;q={};Object.keys(sv.q).forEach(function(k){var n=Math.floor(Number(sv.q[k]));if(!Object.prototype.hasOwnProperty.call(BY,k)||!(n>=1))return;n=Math.min(n,PRICE.maxEach,PRICE.maxTotal-tt);if(n>0){q[k]=n;tt+=n;}});model=sv.model==="sto"?"sto":"own";help=sv.help==="copilot"||sv.help==="handoff"?sv.help:"dfy";}}catch(err){}
 var u=new URLSearchParams(location.search);
-if(u.get("add")){u.get("add").split(",").forEach(function(id,ix){if(BY[id]){if(!q[id])q[id]=1;if(!ix)tab=BY[id][2];}});}
-if(u.get("squad")&&SQ[u.get("squad")])tab=u.get("squad");
+if(u.get("add")){u.get("add").split(",").slice(0,50).forEach(function(id,ix){if(Object.prototype.hasOwnProperty.call(BY,id)){if(!q[id]&&total()<PRICE.maxTotal)q[id]=1;if(!ix)tab=BY[id][2];}});}
+if(u.get("squad")&&Object.prototype.hasOwnProperty.call(SQ,u.get("squad")))tab=u.get("squad");
 panes0.querySelectorAll(".seg button").forEach(function(x){x.setAttribute("aria-pressed",String(x.dataset.m===model))});
 root.querySelector("#help").value=help;
 if(u.get("lane")==="custom")setLane("custom");else render();

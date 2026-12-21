@@ -232,29 +232,52 @@ if(toc&&"IntersectionObserver" in window){var links={};toc.querySelectorAll("a")
   var tio=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){toc.querySelectorAll("a.on").forEach(function(x){x.classList.remove("on")});var a=links[en.target.id];a&&a.classList.add("on");}})},{rootMargin:"-20% 0px -70% 0px"});
   document.querySelectorAll(".prose h2[id]").forEach(function(h){tio.observe(h)});}
 
-/* ---------- Forms (hardened) ---------- */
-var t0=Date.now();
-document.querySelectorAll("form[data-fs]").forEach(function(f){
-  var human=false;["keydown","pointerdown","touchstart"].forEach(function(ev){f.addEventListener(ev,function(){human=true},{passive:true})});
+/* ---------- Forms: Lead Net (our own lead server). Endpoint is assembled at send time ---------- */
+function leadEndpoint(){return ["https://clients",".eyetoad.com","/lead/","send.php"].join("");}
+var SPAMW=["viagra","casino","payday","loan offer","backlink","link building","guest post","free money","telegram","whatsapp group","rank your site"];
+function spammy(t){t=String(t||"").toLowerCase();if(SPAMW.some(function(k){return t.indexOf(k)>-1}))return true;if(/[\u0400-\u04ff\u0600-\u06ff\u4e00-\u9fff]/.test(t))return true;return(t.match(/https?:\/\/|www\./g)||[]).length>2;}
+/* prefill from the URL so a person's assistant can hand over a request that the person then reviews and sends */
+try{var qs=new URLSearchParams(location.search);document.querySelectorAll("form[data-lead]").forEach(function(f){
+  ["interest","message","company"].forEach(function(k){var v=qs.get(k),el=f.querySelector('[name="'+k+'"]');if(!v||!el||el.type==="hidden")return;v=v.replace(/[<>]/g,"").slice(0,1500);if(!v)return;
+    if(el.tagName==="SELECT"){var o=[].filter.call(el.options,function(x){return x.value.toLowerCase()===v.toLowerCase()})[0];if(!o){o=document.createElement("option");o.value=o.textContent=v.slice(0,80);el.appendChild(o);}el.value=o.value;}else el.value=v;});
+  var a=qs.get("source"),ae=f.querySelector('[name="assisted_by"]');if(a&&ae)ae.value=a.replace(/[^\w .:\/@-]/g,"").slice(0,80);
+});}catch(e){}
+document.querySelectorAll("form[data-lead]").forEach(function(f){
+  var started=Date.now(),human=false,busy=false,msg=f.querySelector(".form__msg"),btn=f.querySelector("button[type=submit]");
+  ["keydown","pointerdown","touchstart","input"].forEach(function(ev){f.addEventListener(ev,function(){human=true},{passive:true})});
+  function g(n){var e=f.elements[n];return e&&typeof e.value==="string"?e.value.trim():"";}
+  function say(c,t,field){msg.className="form__msg "+c;msg.textContent=t;f.querySelectorAll("[aria-invalid]").forEach(function(x){x.removeAttribute("aria-invalid")});if(field&&f.elements[field]){f.elements[field].setAttribute("aria-invalid","true");f.elements[field].focus();}}
+  function rescue(){ /* nothing typed is lost: offer phone and a pre-written email */
+    say("err","We couldn't confirm that went through. Your details are still here. Please call ");
+    var p=document.createElement("a");p.href="tel:+18004818638";p.textContent="1-800-481-8638";msg.appendChild(p);msg.appendChild(document.createTextNode(" or "));
+    var m=document.createElement("a");m.href="mai"+"lto:"+d64("c2FsZXM=")+String.fromCharCode(64)+d64("ZXlldG9hZC5jb20=")+"?subject="+encodeURIComponent("AI agent request: "+(g("interest")||"general"))+"&body="+encodeURIComponent([g("name"),g("company"),g("phone"),g("message"),g("army")].filter(Boolean).join("\n"));
+    m.textContent="send it as an email";msg.appendChild(m);msg.appendChild(document.createTextNode("."));
+  }
   f.addEventListener("submit",function(e){
-    e.preventDefault();
-    var msg=f.querySelector(".form__msg"),btn=f.querySelector("button[type=submit]");
-    var hp=f.querySelector('[name="_honey"]');
-    if((hp&&hp.value)||!human){msg.className="form__msg ok";msg.textContent="Thanks — your request is on its way.";f.reset();return;}
-    if(!f.checkValidity()){f.reportValidity();return;}
-    var wait=Math.max(0,4000-(Date.now()-t0));
-    btn.disabled=true;var bt=btn.textContent;btn.textContent="Sending…";
+    e.preventDefault();if(busy)return;
+    if(g("_honey")||g("website_url")){say("ok","Thanks, received.");return;}
+    if(!human||Date.now()-started<3000){say("warn","That was quick. Take a second to check your details, then send again.");return;}
+    if(g("name").length<2){say("err","Please add your name.","name");return;}
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(g("email"))){say("err","Please enter an email we can reply to.","email");return;}
+    if(g("phone")&&g("phone").replace(/\D/g,"").length<10){say("err","That phone number looks short. Fix it or leave it blank.","phone");return;}
+    if(f.elements.sms_ok&&f.elements.sms_ok.checked&&!g("phone")){say("err","Add a phone number if you'd like texts, or untick the box.","phone");return;}
+    if(spammy(g("name"))||spammy(g("message"))){say("err","Please take out extra links and promotional wording, then send again.","message");return;}
     if(typeof window.MAA.beforeSubmit==="function")window.MAA.beforeSubmit(f);
-    setTimeout(function(){
-      var to=d64(f.getAttribute("data-k1"))+String.fromCharCode(64)+d64(f.getAttribute("data-k2"));
-      var fd=new FormData(f);
-      fetch("https://formsubmit.co/ajax/"+to,{method:"POST",headers:{"Accept":"application/json"},body:fd}).then(function(r){return r.json().catch(function(){return{}}).then(function(j){return{ok:r.ok,j:j}})}).then(function(res){
-        var s=String(res.j.success);
-        if(res.ok&&s==="true"){msg.className="form__msg ok";msg.textContent="Got it. A real person will reach out within one business day. Want to talk sooner? Call 1-800-481-8638.";f.reset();}
-        else if(res.j&&res.j.message&&/activat|confirm/i.test(res.j.message)){msg.className="form__msg warn";msg.textContent="Your message was sent, but we couldn't confirm it reached our inbox. To be safe, please also call 1-800-481-8638.";}
-        else throw new Error("fail");
-      }).catch(function(){msg.className="form__msg err";msg.textContent="Something blocked the send. Please call 1-800-481-8638 and we'll take care of you right away.";}).then(function(){btn.disabled=false;btn.textContent=bt;});
-    },wait);
+    var host=location.hostname.replace(/^www\./,""),form=f.getAttribute("data-form-name")||"contact",fd=new FormData(),sms=f.elements.sms_ok&&f.elements.sms_ok.checked;
+    [["name",100],["email",150],["phone",30],["company",120],["interest",120],["tools",200],["lane",40],["army",3000],["message",2000],["assisted_by",80]].forEach(function(x){if(g(x[0]))fd.append(x[0],g(x[0]).slice(0,x[1]))});
+    fd.append("text_consent",sms?"yes":"no");
+    if(sms){fd.append("consent_text",f.querySelector(".sms-text").textContent.replace(/\s+/g," ").trim());fd.append("consent_at",new Date().toISOString());}
+    fd.append("site",host);fd.append("page",location.pathname.slice(0,200));fd.append("form",form);fd.append("service",g("interest")||"AI agents");
+    fd.append("source",host+" "+form+" form");fd.append("_subject","AI Agent Army lead: "+(g("interest")||"general")+" - "+g("name").slice(0,50));
+    fd.append("Referrer",(document.referrer||"Direct / none").slice(0,300));fd.append("Submitted At",new Date().toLocaleString("en-US",{timeZone:"America/Denver"})+" MT");
+    fd.append("lead_device",window.innerWidth<760?"phone":"desktop");fd.append("js_check","human-js-ok");fd.append("_t",String(started));fd.append("_honey","");
+    if(/[?&]leadtest=1(&|$)/.test(location.search))fd.append("_test","1"); /* owner check: our server marks it [TEST] and sends it to the owner only */
+    busy=true;btn.disabled=true;var bt=btn.textContent;btn.textContent="Sending…";
+    var ctl="AbortController" in window?new AbortController():null,to=setTimeout(function(){ctl&&ctl.abort()},20000);
+    fetch(leadEndpoint(),{method:"POST",body:fd,headers:{Accept:"application/json"},credentials:"omit",referrerPolicy:"strict-origin-when-cross-origin",signal:ctl?ctl.signal:undefined})
+      .then(function(r){return r.json().catch(function(){return{}}).then(function(j){if(!r.ok||!j.ok)throw new Error("lead")})})
+      .then(function(){document.dispatchEvent(new CustomEvent("maa:lead",{detail:{form:form,interest:g("interest")}}));f.reset();started=Date.now();say("ok","Got it. A real person will reply, usually within one business day. Want to talk sooner? Call 1-800-481-8638.");})
+      .catch(rescue).then(function(){clearTimeout(to);busy=false;btn.disabled=false;btn.textContent=bt;});
   });
 });
 

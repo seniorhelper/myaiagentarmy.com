@@ -50,7 +50,7 @@ var A={
  hi:"Hey! I'm Rivet, foreman of the Agent Factory. I can explain what an AI agent does, what it costs, or help you size your army. What's on your plate?",
  price:'Two lanes. <b>Ready-made agents</b> (from our templates, fastest): own a Scout from $1,500, a Specialist from $3,500 or a Commander from $7,500, or Subscribe-to-Own from $149, $299 or $599 a month plus a one-time setup. <b>Custom-built agents</b> start at $4,000. Squads of 5+ get volume pricing. <a href="/pricing/">See full pricing</a> or <a href="/factory/">build an estimate</a>.',
  deploy:'We quote development. Deployment, meaning hooking agents into your phones, CRM, inbox and permissions, gets scoped after your <a href="/pricing/#blueprint">Agent Blueprint</a> ($750, credited toward your build), because no two businesses have the same setup. You get a written scope and price before anything starts.',
- one:'Yes! Plenty of people start with just one or two agents. The most common first hire is an <a href="/agents/receptionist/">AI Receptionist</a>. Start small, see the hours come back, then add more. <a href="/factory/?add=ai-receptionist">Start with one</a>.',
+ one:'Yes! One agent is a fine order. Good first picks that are already built and tested: <a href="/agents/invoice-reminder/">Invoice Reminder</a>, <a href="/agents/speed-to-lead/">Speed-to-Lead</a> or <a href="/agents/review-request/">Review Requests</a>. Start small, then add more.',
  many:'One agent or hundreds. The Factory takes up to 100 per order, and bigger armies are planned with you. Big armies get deployed in waves, starting with the agents that free up the most time fastest. Once you pass about six agents, a <a href="/agents/operations/">Commander Agent</a> keeps them coordinated. <a href="/blog/how-many-ai-agents-does-my-business-need/">How many do you need?</a>',
  recep:'An <a href="/agents/receptionist/">AI Receptionist</a> answers your line in your business name, handles routine questions, books appointments and texts you a recap. Callers can always reach a person. From $3,500 to build or $299/mo subscribed.',
  safe:'Every agent gets one job, the least access it needs, a full activity log and a human approval step on anything that spends money, makes a promise or says something sensitive. <a href="/safety/">How we keep agents safe</a>.',
@@ -65,9 +65,18 @@ var A={
  time2:'Curious how much time you\'d get back? The <a href="/time-back/">Time-Back Calculator</a> shows hours per week, per year, and what that\'s worth.',
  ind:'We build agents for <a href="/for/home-services/">home services</a>, <a href="/for/real-estate/">real estate</a>, <a href="/for/ecommerce/">ecommerce</a>, <a href="/for/professional-services/">professional services</a>, <a href="/for/agencies/">agencies</a>, and for <a href="/for/your-life/">your personal life</a>.',
  promise:'Honest answer: nobody can guarantee results with AI, and we won\'t pretend to. What we promise is that we treat your business like our own, build narrow agents that do real work, and keep a human in the loop where it matters.',
+ inv:'The <a href="/agents/invoice-reminder/">Invoice Reminder</a> drafts polite, escalating reminders on unpaid invoices and hands the awkward ones to you. From $1,500 to own or $149/mo plus setup.',
+ lead:'The <a href="/agents/speed-to-lead/">Speed-to-Lead Responder</a> drafts a personal reply to every new lead so nobody waits until morning. From $3,500 to own or $299/mo plus setup.',
+ rev:'The <a href="/agents/review-request/">Review Request Agent</a> asks every finished customer for an honest review, and holds off when there is an open complaint. From $1,500 to own.',
+ rent:'Own or rent? Run your own numbers in the <a href="/own-vs-rent/">Own vs Rent Calculator</a>. Sometimes renting wins, and it will tell you.',
+ ready:'Curious whether AI assistants can find and use your website? The <a href="/agents/agent-ready-audit/">Agent-Ready Audit</a> scores it and writes the fixes.',
+ den:'We\'re headquartered in Denver. Here is <a href="/denver-ai-agents/">AI agents for Denver businesses</a>, including what Colorado law asks of you.',
  fb:'Good question, and I want to get it right. I can talk about pricing, deployment, how many agents you need, safety, or the AI Receptionist. For anything else a human is one call away at <a href="tel:+18004818638">1-800-481-8638</a>.'
 };
 var PRI=[
+ [/(rent|lifetime|one.?time|own vs)/i,"rent"],
+ [/(denver|colorado)/i,"den"],
+ [/(chatgpt|ai search|found by|agent.?ready|llms)/i,"ready"],
  [/(price|pricing|cost|how much|\$|expensive|cheap|budget)/i,"price"],
  [/(deploy|install|set ?up|integrat|connect|crm|hook)/i,"deploy"],
  [/(safe|secur|privacy|data|approve|trust|risk|wrong)/i,"safe"],
@@ -81,6 +90,9 @@ var PRI=[
 ];
 var MIS=[[/(call|phone|reception|answer)/i,"calls"],[/(lead|follow)/i,"leads"],[/(invoice|unpaid|paid|collect)/i,"invoices"],[/(review|star)/i,"reviews"],[/(plan|brief|morning|week|calendar|inbox|email)/i,"brief"],[/(support|ticket|order status|customer service)/i,"support"],[/(bill|renewal|family|personal|life)/i,"life"]];
 var RULES=[
+ [/(invoice|unpaid|collect)/i,"inv"],
+ [/(lead|follow)/i,"lead"],
+ [/(review)/i,"rev"],
  [/(reception|phone|call|answer)/i,"recep"],
  [/(what is|what's an|chatbot|explain|agent do|difference)/i,"what"],
  [/(life|personal|family|bills|home life)/i,"life"],
