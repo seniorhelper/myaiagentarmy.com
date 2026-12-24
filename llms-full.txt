@@ -1,6 +1,6 @@
 # My AI Agent Army, full text
 
-Updated 2026-12-21. Prices are starting points. Canonical pages: https://www.myaiagentarmy.com/
+Updated 2026-12-23. Prices are starting points. Canonical pages: https://www.myaiagentarmy.com/
 
 
 ---
@@ -19,18 +19,45 @@ Price my agentsCall 1-800-481-8638
  Building since 2012
  Headquartered in Denver
 
-Not just a demo
+Built, tested, priced
 
-#### 17 agents are built, tested and running today
-Daily Briefing, Speed-to-Lead, Review Requests, Invoice Reminders, a P&L Builder, a Renewal Sentinel, an Agent-Ready Auditor and more. See their real reports and drafts on a sample business.
-Agent Ready AuditCustomer ReactivationGoogle Business ProfileInvoice ReminderP&L BuilderRenewal SentinelReview RequestSpeed-to-LeadSpend Leak Finder
-See them work Browse all agents
+### 17 agents are ready to go to work
+
+Each one does a single job and shows you its work before anything goes out. Read real sample output before you spend a dollar.
+
+#### Invoice Reminder
+Drafts the polite nudges on unpaid invoices. Hands you the calls only a person should make.
+From $1,500 to own, or $149/mo + setup
+
+#### Speed-to-Lead
+A personal first reply to every new lead, drafted in minutes and waiting for your OK.
+From $3,500 to own, or $299/mo + setup
+
+#### Review Request
+Asks every finished customer for an honest review. Holds off when there is an open complaint.
+From $1,500 to own, or $149/mo + setup
+
+#### Spend Leak Finder
+Reads your statements for price hikes, duplicate charges and tools that overlap.
+From $3,500 to own, or $299/mo + setup
+
+#### Renewal Sentinel
+Tracks licenses, insurance, domains and contracts, down to the cancel-by date.
+From $3,500 to own, or $299/mo + setup
+
+#### Daily Briefing
+One morning email: today's schedule, double bookings, new leads and drafts waiting on you.
+From $1,500 to own, or $149/mo + setup
+
+See all 17 built agentsRead their sample output
+
+Need something that isn't on the shelf, like a phone agent? Those are built to order.
 
 The real problem
 
 ### You didn't start a business to answer the same email 40 times
 
-Calls while you're on a job. Leads that go cold while you're in a meeting. Invoices at 9 p.m. The work that grows the business keeps getting interrupted by the work that just keeps it running.
+Leads that go cold while you're on a job. Invoices at 9 p.m. The work that grows the business keeps losing to the work that keeps it running.
 
 275interruptions a day for heavy users, counting pings outside core hoursMicrosoft Work Trend Index 2025
 
@@ -38,11 +65,58 @@ Every 2 minthe average worker gets interrupted during the core workdayMicrosoft 
 
 82%of leaders are confident they'll use digital labor to expand capacity in the next 12–18 monthsMicrosoft Work Trend Index 2025
 
+Why people pick us
+
+### Most AI tools are rented. Yours can be owned.
+
+Renting is a fine way to try things. But once an agent holds your prices, your rules and your voice, it helps to know it stays yours.
+
+Run the own vs rent mathSee every price
+
+What you get here
+- Prices in public. From $1,500 to own, or $149 a month plus setup.
+- Ownership in writing. Your setup, your data, a permanent license.
+- A person approves. Agents draft. Nothing customer-facing goes out on its own.
+- Proof first. Real sample output for all 17 built agents.
+- A real phone number. Headquartered in Denver, building since 2012.
+
+How it works
+
+### From "I'm drowning" to a working agent, in four moves
+
+- Blueprint. We map where your hours go and write the plan: jobs, tools, approval rules, price. $750, credited to your build.
+
+- Build. Each agent is set up and tested against your real situations before it touches a customer.
+
+- Go live in waves. Safest, biggest wins first. Each wave is checked before the next one starts.
+
+- Care. We tune and update your agents as your business changes.
+
+The full process
+
+See the difference
+
+### Same day. Watch the busywork leave your calendar.
+
+Toggle between a typical owner's day and the same day with a small agent team.
+
+Without agentsWith an agent team
+
+0.0 hours handed to agents today
+
+8a9a10a11a12p1p2p3p4p5p
+
+You
+
+Your agents
+
+An illustrative day, not a client's real schedule. Your mix will look different, so run your own numbers in the Time-Back Calculator.
+
 Meet the squads
 
 ### Pick the jobs. We build the agents.
 
-Every agent in the factory does one job, connects to the tools you already use, and checks with you before anything important. Mix and match from any squad.
+43 agents across seven squads. One job each, inside the tools you already use.
 
 #### Receptionist squad
 Built to order: answers in your business name, books by your rules and texts you the recap.
@@ -53,7 +127,7 @@ Built to order: answers in your business name, books by your rules and texts you
 Meet the receptionists
 
 #### Sales squad
-Answers new leads within minutes and keeps every open quote warm until a person closes it.
+Drafts a reply to every new lead within minutes and keeps open quotes from going quiet. A person closes.
 
 - Speed-to-Lead Responder
 - Follow-Up Agent
@@ -73,111 +147,53 @@ Drafts content, keeps your profiles active and asks for reviews. You approve bef
 
 - Review Request Agent
 - Google Business Profile Agent
-- Content Drafting Agent
+- Agent-Ready Auditor
 Meet the marketers
 
 #### Operations squad
-Sorts the inbox, runs the schedule and briefs you every morning. A Commander keeps the army in step.
+Briefs you every morning, turns meetings into tasks and keeps watch over the other agents.
 
-- Inbox Triage Agent
-- Scheduling & Dispatch
+- Daily Briefing Agent
+- Meeting to Actions Agent
 - Commander Agent
 See operations agents
 
 #### Admin & finance squad
-Chases invoices, sorts receipts and preps the books so your bookkeeper starts with clean data.
+Drafts invoice reminders, builds your P&L from bank files and flags charges you forgot you pay.
 
 - Invoice Reminder Agent
-- Bookkeeping Prep Agent
-- Onboarding Agent
+- P&L Builder
+- Spend Leak Finder
 Explore admin agents
 
 Not just for work: personal agents for bills, family calendars and life admin →
 
 Inside the factory
 
-### Every agent is stamped for one job, then joins your army
+### Ready-made off the line, or built around you
 
-Two ways off the line. Ready-made agents start from our agent templates, so we configure instead of invent and they launch fast. Custom-built agents are coded from scratch by our full-stack developers for workflows nobody else has.
+Ready-made agents start from tested templates, so you pay for setup, not invention. Custom-built agents are coded from scratch for the workflow nobody else has.
 
-Build ready-madePlan a custom build
+Price ready-made agentsPlan a custom build
 
 Factory floor · live
 
 0agents built
 
-See the difference
-
-### Same day. Watch the busywork walk off your calendar.
-
-Toggle between a typical owner's day and the same day with a small agent team. The coral blocks are the interruptions. Watch where they go.
-
-Without agentsWith an agent team
-
-0.0 hours handed to agents today
-
-8a9a10a11a12p1p2p3p4p5p
-
-You
-
-Your agents
-
-An illustrative day, not a client's real schedule. Your mix will look different, so run your own numbers in the Time-Back Calculator.
-
-How the factory works
-
-### From "I'm drowning" to a working agent, in four moves
-
-- Blueprint. We map where your hours go, pick the agents that give the most time back first, and write it all down: jobs, tools, guardrails, timeline.
-
-- Build. Our developers build and test each agent against your real situations before it ever talks to a customer.
-
-- Deploy in waves. Agents go live one wave at a time, starting with the safest, biggest wins. Deployment is scoped once we've seen your setup.
-
-- Care. We monitor, tune and update your agents as your business changes, so they get sharper instead of stale.
-
-The full process
-
-Where this is headed
-
-### The shift to AI agents is already in the numbers
-
-These aren't our projections. They're published forecasts and search data. The future of work runs on teams of people and agents together.
-
-See where AI agents are headed, with more charts →
-
-Any size army
-
-### Start with one. Scale to hundreds. Your call.
-
-You don't have to buy the whole army. Start with the one job that drives you crazy, then add agents as the hours come back.
-
-#### A single agent
-One job handled for good. Start with the job that nags at you most: unpaid invoices, slow replies to leads, or the phone.
-Start with one
-
-#### A squad of 3–10
-Front office, sales follow-up and reviews working together. Past six agents, a Commander keeps everyone coordinated.
-Build a squad
-
-#### An army of hundreds
-For multi-location teams with many repeatable workflows. Franchises can run thousands of copies of one agent. Rolled out in waves, each measured before the next.
-How many do you need?
-
 Built with guardrails
 
 ### Agents do the work. You stay the boss.
 
-An AI agent that can act needs rules, so every agent we build gets the same chain of command: one clear job, the least access it needs, a log of everything it does, and a human approval step on anything that spends money, makes a promise or says something sensitive.
+Every agent gets the same chain of command: one clear job, the least access it needs, a log of everything it does, and a person's approval on anything that spends money, makes a promise or says something sensitive.
 
-Gartner expects over 40% of agentic AI projects to be canceled by the end of 2027 over costs, unclear value and weak risk controls. That's exactly why we start narrow, prove value, and grow from there.
+Gartner expects over 40% of agentic AI projects to be canceled by the end of 2027 over costs, unclear value and weak risk controls. So we start narrow, prove the value, and grow from there.
 
 How we keep agents safe
 
 Every agent ships with
 - One job, written down, with clear limits
 - Approval checkpoints you choose
-- An instant hand-off to a real person
+- A hand-off to a real person
 - Activity logs you can read
 - An off switch, always
 
@@ -193,78 +209,80 @@ Template agents set up and tested for your business. Own one outright, or Subscr
 
 - Scout from $1,500 · Specialist from $3,500 · Commander from $7,500
 - Volume pricing on squads of 5+
-- You own your agent and your data
-Price my army
+- One agent is a fine order
+Price my agents
 
 Exactly your way
 
 #### Custom-Built Agents
 from $4,000 per custom build
-When your workflow is one of a kind, our full-stack developers design, code and test an agent around exactly how your business runs.
+When your workflow is one of a kind, our full-stack developers design, code and test an agent around how your business runs.
 
 - Single workflow from $4,000 · multi-step $7,500–$15,000
-- Custom multi-agent armies from $15,000
+- Multi-agent builds from $15,000
 - The custom code we write for you is yours
 Compare both lanes
 
 Field manual
 
-### Learn the ground before you build
+### Read this before you buy from anyone
 
-#### What an AI agent army actually is
-Commanders, specialists and hand-offs, in plain English.
-Read
-
-#### The first 5 agents to hire
-The order that gives most small businesses the fastest time back.
+#### 15 questions before you buy an AI agent
+Good answers, worrying answers, and ours, including the ones that don't flatter us.
 Read
 
 #### What AI agents really cost
-Build, deployment, usage and care, broken down honestly.
+Build, deployment, usage and care, broken down with published prices.
 Read
 
-#### Your time is the one thing you can't buy more of. Until now.
+#### How AI agents find your business
+What is proven, what is likely and what is hype, plus a 60-minute checklist.
+Read
 
-Tell the factory which jobs you want off your plate. You'll get a starting estimate in seconds, and a real person follows up.
+Your turn
 
-Build my army Call 1-800-481-8638
+### Tell us the job you want off your plate
+A real person reads it and answers. If an agent is the wrong fix, we'll say so.
+Call 1-800-481-8638
 
 FAQ
 
-### Frequently asked questions
+### Straight answers
 
 Q: Can I buy just one AI agent?
-A: Yes. Start with a single agent, such as a Speed-to-Lead Responder or an Invoice Reminder, and add more once you see the hours come back. You never have to buy a whole army.
+A: Yes. One agent is a normal order. Most people start with the job that nags at them most, such as unpaid invoices or slow replies to new leads, and add another only after the first one has earned its keep.
 
-Q: Is ordering hundreds of AI agents realistic?
-A: Yes, when each agent does one narrow job and the army is deployed in waves. Larger orders usually make sense for multi-location businesses with many repeatable workflows, and franchises can run thousands of copies of the same agent. We start with the agents that free up the most time fastest and measure each wave before adding the next.
+Q: Which agents are ready now, and which are built to order?
+A: Seventeen agents are built and tested, including Invoice Reminder, Speed-to-Lead, Review Request, Daily Briefing and the P&L Builder. Each has sample output you can read. Everything else, including phone agents such as the AI Receptionist, is built to order after a written Blueprint.
 
 Q: Do I own my AI agent?
-A: Yes. You own your agent's setup, your data and everything it produces, with a permanent license to run it. Custom code written for you is yours outright. We keep only our general engine and templates.
+A: Yes, if you choose Own It. You own the agent's setup, your data and everything it produces, with a permanent license to run it. Custom code written for you is yours. We keep our general engine and templates. Subscribe-to-Own includes a buyout option.
 
-Q: What is the difference between an AI agent and a chatbot?
-A: A chatbot answers questions. An AI agent works toward a goal: it can check a calendar, book an appointment, draft a quote, send a follow-up and report back, within rules and approval steps you set.
+Q: Will an agent send things without asking me?
+A: Not unless you say so. Our agents draft, and a person approves anything that goes to a customer, spends money or makes a promise. You choose the approval rules, every action is logged, and every agent has an off switch.
 
 Q: What do AI agents cost?
-A: Ready-made agents start at $1,500 to own for a Scout, $3,500 for a Specialist and $7,500 for a Commander, or from $149, $299 or $599 per month plus a one-time setup fee on Subscribe-to-Own. Custom-built agents start at $4,000. Deployment is scoped after your Agent Blueprint.
+A: Ready-made agents start at $1,500 to own for a Scout, $3,500 for a Specialist and $7,500 for a Commander, or $149, $299 or $599 a month plus a one-time setup fee on Subscribe-to-Own. Custom builds start at $4,000. Deployment is quoted after your Blueprint, and usage is billed at cost.
 
-Q: Who handles deployment?
-A: You choose your level of help: Done-For-You, where we deploy and run your agents; Co-Pilot, where your team deploys with our guidance; or Handoff, where you get configured agents with documentation. Deployment is priced after the Blueprint because every business's tools are different.
+Q: What is the Agent Blueprint?
+A: A written plan, $750, that maps where your hours go, which agents to start with, what each one may and may not do, and your deployment scope and price. The $750 is credited toward your build if you go ahead within 60 days.
 
-Q: Will AI agents replace my team?
-A: They are designed to take repetitive work off your team's plate, not replace the people who build relationships, make judgment calls and close deals. What you do with the time back is yours to decide: grow, serve customers better or simply work fewer nights.
+Q: Is an AI agent the same as a chatbot?
+A: No. A chatbot answers questions in a chat window. An agent works a job from start to finish inside your tools: it reads the unpaid invoices, drafts each reminder in the right tone, and flags the ones a person should call. You approve the result.
 
 ---
 Source: https://www.myaiagentarmy.com/pricing/
 
-## AI Agent Pricing
-Ready-made from our templates, or custom-built from scratch. Own it or subscribe. You'll know the price before we build.
-Build my armyTalk to a human
+Every price, in public
+
+## AI Agent Pricing: Own From $1,500
+Or $149 a month plus setup. Custom builds from $4,000. A written price before any work starts.
+Price my agentsCall 1-800-481-8638
 
 Two ways to build
 
-### Ready-made from our templates, or custom-built from scratch
-Start from one of our agent templates and launch fast, or have our full-stack developers build exactly what your business needs. Either way, you can own it or subscribe.
+### Ready-made, or built around you
+Start from a tested template and pay for setup instead of invention. Or have an agent coded from scratch for the workflow nobody else has.
 
 Fastest launch
 
@@ -282,11 +300,11 @@ or $500 setup + from $149/mo on Subscribe-to-Own
 
 - Commander: own from $7,500, or $1,500 setup + from $599/mo
 
-- 43 agent templates across 7 squads, 17 already built and tested, each tested on your setup before it goes live
+- 43 agent templates across 7 squads. 17 are built and tested; the rest are built to order
 
 - Optional Agent Care from $99/mo per agent (included on Subscribe-to-Own)
 
-Build a ready-made army
+Price ready-made agents
 
 Exactly your way
 
@@ -308,15 +326,15 @@ Monthly Subscribe-to-Own options quoted in your Blueprint
 
 - Agent Care from 5% of the build per month
 
-Plan a custom build
+How custom builds work
 
 Prices are starting points and can change. Your Agent Blueprint confirms scope and price in writing before work begins.
 
 What you own
 
-### Your agent is yours. Our engine stays ours, so we can keep prices fair.
+### Your agent is yours. Our engine stays ours.
 
-This is the standard way software builders work, and we think it's the fairest. Here's exactly how it splits.
+That split is what keeps ready-made prices low. Here is exactly where the line sits.
 
 Yours | Ours | 
 
@@ -332,13 +350,13 @@ Why it works this way
 
 ### Reusable templates are why ready-made costs less
 
-Because a ready-made agent starts from a template we've already engineered, you pay for setup and testing, not invention. That's how an AI Receptionist can start at $3,500 to own instead of a five-figure custom build.
+A ready-made agent starts from a template that is already engineered and tested, so you pay for setup, not invention. That is how a Speed-to-Lead agent can start at $3,500 to own, when agency quotes for a from-scratch build often start in five figures.
 
-And when you need something truly yours, custom builds give you full ownership of the custom work. Many businesses mix both: ready-made agents for the common jobs, one custom agent for the thing that makes them different.
+When you need something that is only yours, a custom build gives you the code as well. A sensible mix: ready-made agents for the common jobs, one custom agent for the thing that makes you different.
 
 Your data never travels. We never reuse a client's data, settings or anything specific to their business. What we reuse is the general engineering, the same way a builder reuses blueprints, not your furniture.
 
-Where every army starts
+Where every build starts
 
 ### The Agent Blueprint: $750, credited toward your build
 
@@ -382,7 +400,7 @@ Run the math
 
 ### Own it vs. Subscribe-to-Own over time
 
-One ready-made Specialist agent at starting prices: owning it with Agent Care versus Subscribe-to-Own. Lower upfront cost or lower long-run cost. Pick what fits your cash flow.
+One Specialist agent at starting prices. Subscribe-to-Own costs less in year one. Owning costs less from about month 13 on. Pick what fits your cash flow, or run your own numbers.
 
 #### Squad volume pricing
 Agents that share tools, data and setup cost less to build together. Estimated savings on ready-made build and setup fees: 10% at 5–9 agents, 15% at 10–24, 20% at 25+. Monthly rates see 5%, 10% and 15%.
@@ -399,32 +417,27 @@ Ready-made ranks
 
 Rank | What it handles | Examples | Own it | Subscribe-to-Own | 
 
-Scout | One task, one or two tools | Review Request, Inbox Triage, Invoice Reminder, Daily Briefing | from $1,500 | $500 setup + from $149/mo | 
+Scout | One task, one or two tools | Review Request, Invoice Reminder, Google Business Profile, Daily Briefing | from $1,500 | $500 setup + from $149/mo | 
 
-Specialist | Multi-step workflow, several tools | AI Receptionist, Speed-to-Lead, Quote Drafting, Scheduling & Dispatch | from $3,500 | $1,000 setup + from $299/mo | 
+Specialist | Multi-step workflow, several tools | Speed-to-Lead, P&L Builder, Spend Leak Finder, Renewal Sentinel, Agent-Ready Auditor | from $3,500 | $1,000 setup + from $299/mo | 
 
 Commander | Coordinates other agents, approvals, reporting | Commander Agent | from $7,500 | $1,500 setup + from $599/mo | 
 
-Why we're not the cheapest: a cheap agent that answers wrong, books the wrong time or goes stale costs more than it saves. You're paying for a team that has built for businesses since 2012, designs around how sales and service actually work, and keeps a human in the loop where it counts.
+We are not the cheapest option, and sometimes the cheapest option is right. A $25 to $50 a month app is a fine way to test an idea. Our price buys an agent set up around your rules, tested on your real situations, approved by a person where it counts, and yours to keep. Before you sign with anyone, including us, ask these 15 questions.
 
 #### See your number in 30 seconds
 Pick ready-made agents in the Factory, or switch to custom, and the estimate updates as you build.
-Open the Factory Read the full cost breakdown
+Open the Factory Ask for a written quote
 
-Related:
-- The Agent Ready Auditor is a Specialist agent from $3,500.
-- Before you sign with anyone, run these 15 questions for any AI agent company.
-- Need something no template covers? See custom AI agent development.
-- The Google Business Profile agent is a Scout agent from $1,500.
-- The Scout tier covers the Invoice Reminder agent.
-- Not sure which fits? Use the own vs rent calculator.
-- The P&L Builder is a Specialist agent from $3,500.
-- Specialist agents like the Renewal Sentinel start at $3,500.
-- The Spend Leak Finder is a Specialist agent from $3,500.
+Your turn
+
+### Tell us the job. Get a straight answer.
+A real person reads it. If an agent is the wrong fix, we'll say so.
+Call 1-800-481-8638
 
 FAQ
 
-### Frequently asked questions
+### Pricing questions, answered
 
 Q: How much does an AI agent cost?
 A: Ready-made agents start at $1,500 to own for a Scout, $3,500 for a Specialist and $7,500 for a Commander. On Subscribe-to-Own they start at $149, $299 or $599 per month plus a one-time setup fee of $500, $1,000 or $1,500. Custom-built agents start at $4,000 for a single workflow.
@@ -447,296 +460,334 @@ A: Deployment depends on your phone system, CRM, inbox, calendar, permissions an
 Q: Are there ongoing usage costs?
 A: Yes. AI model usage, phone minutes and third-party software are billed at cost or run on your own accounts. Your Blueprint estimates these based on your expected volume.
 
+Q: Can I cancel Subscribe-to-Own early?
+A: Subscribe-to-Own is a 2 to 4 year term. Early exit and buyout terms are written into your agreement before you sign, and we walk through them with you. If you want the freedom to stop at any time, owning the agent outright is the better fit.
+
+Q: Is there a cheaper way to start?
+A: Yes. Start with one Scout agent from $1,500 to own, or $149 a month plus $500 setup. Or buy only the $750 Agent Blueprint, which is a written plan you keep whether or not you build with us.
+
 ---
 Source: https://www.myaiagentarmy.com/how-it-works/
 
-## How the Agent Factory Works
-A clear job. The right tools. Rules about what needs your sign-off. That's how good hires work, and it's how we build agents.
-Build my armyTalk to a human
+## How It Works: From Call to Live AI Agent
+See your part, our part, and what you hold in your hands at each step.
+Plan my first agentCall 1-800-481-8638
 
-The short version
+The short answer
+You describe one job. We write an Agent Blueprint ($750, credited toward your build within 60 days). Then we build, test on your real cases, and switch it on with a person approving what goes out. You can stop after the Blueprint and keep the written plan.
 
-### We build agents the way a good manager hires
+The real path
 
-Clear job description. The right tools. Rules about what needs sign-off. A trial period before the real thing. Then regular check-ins so they keep getting better.
+### Who does what, from first call to live agent
+Stage | What you do | What you have at the end | 
+1. First call or note | Name the job that eats your week. Say what tools you use. | A straight read: ready-made, custom, or no agent at all | 
+2. Blueprint | Walk us through how the job is done today. Bring real examples. | A written plan with scope, price and timeline | 
+3. Agreement | Choose to own or Subscribe-to-Own. Read the terms and sign. | A signed scope that beats anything a website says | 
+4. Access | Grant only the access the job needs, on your accounts where possible. | Logins you control and can revoke | 
+5. Build | Answer questions. Approve the wording and the rules. | An agent with your services, prices, policies and tone | 
+6. Test | Review what it drafts for real past cases. Mark what is wrong. | Fixes made before a customer sees anything | 
+7. Go live | Approve, edit or reject each draft in the outbox. | One working agent and a log of what it did | 
+8. Care | Tell us when prices, hours or services change. | Tuning and updates, if you have Agent Care | 
 
-That's the whole philosophy behind our AI agent development. The technology changes every month. The fundamentals of getting real work done don't. Our team has been building for businesses since 2012, and the founder spent years managing sales teams at multi-million-dollar plumbing and national remodeling companies. We design agents around how work actually flows, not around a demo.
+Stage 2
 
-Step by step
+### What the $750 Blueprint contains
 
-### From first call to a working AI agent team
+- Where your hours go now
+- Which agent to build first, and which to skip
+- Each agent's job, limits and hand-off rule
+- The tools it touches, and whether they can connect
+- An approval map: handles, drafts, or human only
+- Deployment scope and price
+- Estimated usage costs for your volume
+- A timeline
+If you lean toward Subscribe-to-Own, ask for the early exit and buyout terms in writing here.
 
-Step 1 · Blueprint
+Your homework
 
-#### Map the hours, pick the first wave
-We dig into where your time goes, which tools you already use, and which jobs are predictable enough to hand off. You get a written Agent Blueprint: each agent's job, the tools it can reach, the approval checkpoints, the deployment scope and price, and a timeline. ($750, credited toward your build within 60 days.)
+### Bring these and it goes faster
 
-Step 2 · Build
+- Ten real examples. Past emails, leads or invoices, including two ugly ones.
+- Your price sheet and policies. The current ones, not the 2023 PDF.
+- A list of tools. Inbox, calendar, accounting, CRM, phone system.
+- One approver. The person who says yes or no to drafts.
+- Your red lines. What the agent must never say or do.
 
-#### Instructions, knowledge and tools
-Each agent gets a written role, your business knowledge (services, prices, policies, tone), and connections to the specific tools it needs. Nothing more. We build on leading AI models and connect through your tools' official integrations wherever they exist.
+A worked example
 
-Step 3 · Test
+### What day one can look like
+This is the Speed-to-Lead agent on Sunrise Plumbing, a made-up sample business. It is sample data, not a client result.
+7:10 a.m.
 
-#### Practice runs before real customers
-We throw your real situations at every agent: the angry caller, the weird request, the after-hours emergency, the question it shouldn't answer. It has to hand off cleanly, ask for approval where it should, and say "I'm not sure" when it isn't.
+#### The overnight pile
+Three new leads are waiting. The oldest has waited 12 hours 5 minutes, so it goes to the top.
 
-Step 4 · Deploy in waves
+Already drafted
 
-#### Biggest win first, then grow
-Wave one is the agent that gives you the most time back with the least risk, often an AI Receptionist or a lead responder. We watch it closely, tune it, and only then add the next wave. Ordering 100 agents still starts this way.
+#### Three replies, none sent
+Each reply sits in the outbox. You read it, change a line if you like, and approve.
 
-Step 5 · Care
+Held for you
 
-#### Monitor, tune, update
-Businesses change. Prices change. AI models change. With Agent Care, we review activity, fix what drifted, and update agents so they stay accurate. It's included with Subscribe-to-Own and available from $99/mo per agent on Build & Own.
+#### One complaint
+A customer says a leak came back. The agent writes no reply. It leaves a high-priority note to call him.
 
-Inside one agent
+Read the full sample report, or browse all 17 sample outputs.
 
-### What every agent is made of
+Stage 7
 
-#### A goal
-One job, written so a new hire could follow it. "Answer calls, book estimates, text the owner a recap."
+### Who runs the deployment
+Level | We do | You do | Fits | 
+Done-For-You | Deploy, monitor and tune | Approve the plan and the drafts | Owners who want it handled | 
+Co-Pilot | Build, then guide your team | Connect tools with our playbook | A business with a tech person | 
+Handoff | Deliver a configured agent with documentation | Deploy and run it | Technical teams and agencies | 
 
-#### Knowledge
-Your services, hours, service area, policies and tone, kept in a source you approve and can update.
+Deployment is priced after the Blueprint because phone systems, inboxes and permissions differ so much. Agent prices are public.
 
-#### Tools
-Calendar, CRM, inbox, phone, payments: only the ones the job needs, with the least access possible.
+After the first one
 
-#### Rules
-What it must never do, what needs your approval, and when to hand off to a human.
+### Add agents in waves
+Start with the agent that returns the most time at the least risk. Watch it on real work. Then add the next one.
+A common second step for a trade: the reply agent wins the job, you do the work, and the Review Request agent drafts the ask. With several agents running, a Commander agent lists every draft waiting on you in one place.
 
-What you need to bring
-- An hour for the discovery call
-- Access to the tools the agents will use
-- Your real FAQs, prices and policies
-- Someone to approve sensitive actions
+#### Start with one job
+Tell us what it is and we will tell you whether an agent fits.
+See agents and prices
 
-What we handle
-- Agent design, instructions and guardrails
-- Building and testing every agent
-- Deployment, at the level of help you choose
-- Monitoring and tuning with Agent Care
+Your turn
 
-Chain of command
-
-### How a squad works together
-
-When you have several agents, they pass work to each other the way a good team does. A Commander Agent keeps everyone in step and reports to you.
-
-#### You
-Set the goals, approve what matters, read the morning briefing.
-
-#### Commander Agent
-Routes work, tracks what's done, collects your approvals, flags problems.
-
-#### Specialists and Scouts
-Each does its one job and hands off to the next agent, or to a person.
-
-#### Ready for your Blueprint?
-Start by picking agents in the Factory, or just tell us what's eating your week.
-Build my army Talk it through
-
-Related:
-- Want it built from scratch? Read about custom agent builds.
+### Tell us the job. Get a straight answer.
+A real person reads it. If an agent is the wrong fix, we'll say so.
+Call 1-800-481-8638
 
 FAQ
 
 ### Frequently asked questions
 
 Q: How long does it take to build an AI agent?
-A: It depends on the agent's rank, the tools it connects to and how ready your data is. A Scout is much quicker than a Commander. Your Agent Blueprint includes a written timeline before any build starts.
+A: It depends on the agent's rank, the tools it connects to and how tidy your information is. We don't publish a standard turnaround. Your Agent Blueprint gives a written timeline before any build starts.
 
-Q: What AI models do you build on?
-A: We build on leading commercial AI models and choose the right one for each job based on accuracy, speed and cost. We connect to your tools through their official integrations wherever they exist.
+Q: What happens on the first call?
+A: You describe the job that is eating your time and name the tools you use. We say whether a ready-made agent fits, whether it needs a custom build, or whether an agent is the wrong fix.
 
-Q: Do I need technical skills to use AI agents?
-A: No. With Done-For-You service we handle deployment and ongoing care. You approve the plan, approve sensitive actions and read the reports. Teams with technical staff can choose Co-Pilot or Handoff instead.
+Q: Do I have to build after buying the Blueprint?
+A: No. The Blueprint is a written plan you can keep. If you move forward within 60 days, the $750 is credited toward your build.
 
-Q: What happens if an agent makes a mistake?
-A: Agents are tested against real scenarios before launch, limited to the access their job needs, and set to hand off or ask for approval when unsure. Activity is logged, so mistakes can be traced and the agent tuned. You can switch any agent off at any time.
+Q: Do I need technical skills?
+A: No, if you choose Done-For-You. You explain how the job works, grant access, and approve drafts. Co-Pilot and Handoff are there for businesses with someone technical on staff.
 
 Q: Can agents work with the software I already use?
-A: Usually, yes. Agents connect to common calendars, inboxes, CRMs, phone systems and accounting tools. We confirm every connection during the Blueprint, and if a tool has no way to connect, we tell you up front.
+A: Agents connect to common tools, but exact connections are confirmed in your Blueprint. If something cannot connect, you hear that before you pay for a build.
+
+Q: What happens if a test turns up mistakes?
+A: We fix them and run the cases again before launch. After launch, drafts still wait for your approval, and you can switch any agent off.
 
 ---
 Source: https://www.myaiagentarmy.com/safety/
 
-## Safety Built Into Every Agent
-Agents do the work. You stay the boss. Here's exactly how we keep it that way.
-Build my armyTalk to a human
+## AI Agent Safety: You Approve, It Drafts
+Here is exactly where each agent stops and waits for you.
+Ask about safeguardsCall 1-800-481-8638
 
-Why this page exists
+The short answer
+Our built agents draft and a person approves. Each one gets one job, only the access that job needs, a log of what it did, and an off switch. Nothing is sent automatically unless you write a rule that allows it, such as a morning briefing emailed to yourself.
+Why so strict? In 2024 a Canadian tribunal held Air Canada responsible after its website chatbot gave a customer wrong refund information (Manatt summary). Plan as if you own whatever your software says.
 
-### An agent that can act needs rules that can't be talked around
+Approval rules
 
-A chatbot that says something wrong is embarrassing. An agent that does something wrong (books a job you can't do, promises a refund, emails the wrong client) costs real money and real trust. So safety isn't a feature we bolt on at the end. It's how every agent is designed from day one.
+### Where each agent stops
+These rules show up in the sample runs on a made-up plumbing company. Open any one and check.
+Agent | It prepares | Where it stops | 
+Invoice Reminder | Payment reminder drafts | 30+ days late, disputed or no email: a note for you to handle it yourself | 
+Speed-to-Lead | Reply drafts to new leads | A complaint gets no reply, only a call-back note | 
+Review Request | Review ask drafts | Holds the ask while a complaint is open and skips do-not-contact customers | 
+Customer Reactivation | Check-in drafts with a reason | Skips customers with an unpaid balance | 
+Desktop Organizer | A move plan | Moves nothing until you approve. Duplicates go to a review folder | 
+Meeting to Actions | Tasks and recap emails | Quotes the words behind each task so you can check it | 
+Content Repurposer | Post drafts from your articles | You copy and publish each piece | 
 
-Courts and regulators are paying attention, too. In one widely reported 2024 case, a Canadian tribunal held an airline responsible for incorrect refund information its own website chatbot gave a customer (Manatt summary of Moffatt v. Air Canada). The lesson for every business: what your AI says on your behalf, you own.
+You set the line
 
-The guardrails
+### Three buckets for every action
+Bucket | Typical examples | Who decides | 
+Agent handles | Reading, sorting, matching, totaling, logging | Runs on its own | 
+Agent drafts | Messages, posts, reminders, quotes, refund replies | You approve, edit or reject | 
+Human only | Legal, tax or medical advice, hiring decisions, negotiations | The agent stays out | 
 
-### Eight rules every agent we build follows
+We map this in the Blueprint. Want one low-risk message type to skip approval later? That is your written call, and you can take it back.
+Built-to-order phone and chat agents talk in real time, so nobody can approve each sentence. Their limits are set and tested before launch: what they may say, when they hand off to a person, and a plain statement that the caller is talking to software.
 
-#### 1. One job
-Each agent has a single written job with clear limits. Narrow agents are easier to test, trust and fix.
+Access, logs, off switch
 
-#### 2. Least access
-Agents only reach the tools and data their job requires. A review agent never sees your bank account.
+### Three controls you keep
 
-#### 3. Human approval
-Anything that spends money, makes a commitment or touches a sensitive subject waits for a person to say yes.
+#### Least access
+An agent gets what its job needs and no more. A review agent has no reason to see your bank export, so it never gets one.
 
-#### 4. Instant hand-off
-Customers can always reach a human. Agents escalate the moment something is outside their job.
+#### A log you can read
+Runs, drafts, approvals and deliveries are recorded. When something looks off, you can trace what happened and when.
 
-#### 5. Honest about being AI
-We recommend agents say they're automated assistants. They never pretend to be a person.
+#### An off switch
+Pause any agent and go back to doing the job the old way. Keep the old way written down for that day.
 
-#### 6. Everything logged
-Every action is recorded so you can see what happened, when, and why.
-
-#### 7. Tested first
-Agents practice on realistic scenarios, including tricky and adversarial ones, before they meet customers.
-
-#### 8. Off switch
-Any agent can be paused immediately, and work falls back to your normal process.
-
-Approval checkpoints
-
-### You decide where the line is
-
-During the Blueprint we sort every action an agent might take into three buckets. You can move things between buckets any time.
-
-Bucket | Examples | 
-
-Agent handles | Answering routine questions, booking open slots, sending reminders, sorting the inbox, logging calls | 
-
-Agent drafts, you approve | Quotes, refunds, replies to negative reviews, published content, unusual discounts | 
-
-Human only | Legal, tax or medical advice, hiring decisions, negotiations, anything you name | 
+One honest limit: an agent that reads email can be steered by an odd or hostile message. That is a reason to actually read a draft before you approve it.
 
 Your data
 
-### Handled like it's ours, because we run businesses too
+### Where your information goes
 
-- Agents get the minimum data their job needs, and nothing else.
+- We prefer running agents on accounts you own, so you can revoke access.
+- We review each AI and software provider's data terms with you in the Blueprint.
+- Passwords stay in the tools' own access controls, not in an agent's instructions.
+- One client's data is never reused for another.
+- Texts and calls need consent, and opt-outs are honored.
 
-- We prefer running agents on accounts you own, so you keep control of your data and can revoke access any time.
+Check any vendor
 
-- We review each AI and software provider's data terms with you during the Blueprint, so you know exactly where information goes.
+### Ask these before you sign
 
-- Credentials are stored with the access controls of the tools themselves, never pasted into an agent's instructions.
+- What can it send without me? Get the list.
+- Whose accounts does it run on? Yours is better.
+- Can I see a log? Ask for a sample.
+- How do I turn it off? Today, not after a ticket.
+- What do I keep if I leave? In writing.
+More in our questions to ask before you buy.
 
-- Calls and texts follow consent rules: agents only contact people who've asked to hear from you, and honor opt-outs.
+Industry and law
 
-Straight talk: no AI system is perfect, and anyone who says theirs never makes mistakes isn't being honest. Our job is to make mistakes rare, small, visible and easy to fix.
+### Trust is still being earned
+In a Gartner survey of 360 IT application leaders at companies with 250 or more employees (May and June 2025), 74% saw AI agents as a new attack vector and only 13% strongly agreed they had the right governance in place. Those are big firms with security teams. A small business needs simple rules even more.
+Colorado has its own AI law, with main duties starting January 1, 2027. See what Colorado's AI rules mean for your business. That is general information, not legal advice.
+Straight talk: AI makes mistakes. The goal is to catch them in the outbox, where they cost you ten seconds.
 
-The pattern in that data is the opportunity: lots of interest, low trust in fully autonomous agents. Narrow agents with human checkpoints are how you get the benefit without the risk. More on telling real agents from hype.
+Your turn
 
-#### Want to see the guardrails for your business?
-Every Blueprint includes a written approval map for each agent: what it handles, what it drafts and what stays human.
-Start building How we build
-
-Related:
-- Compare vendors with our buyer's guide to AI agent companies.
-- Curious how Colorado's rules fit? See Denver AI agents and Colorado law.
+### Tell us the job. Get a straight answer.
+A real person reads it. If an agent is the wrong fix, we'll say so.
+Call 1-800-481-8638
 
 FAQ
 
 ### Frequently asked questions
 
 Q: Can an AI agent spend money or make promises on my behalf?
-A: Only if you allow it. By default, anything that spends money, offers a refund or discount, or makes a commitment is drafted by the agent and waits for a person to approve it.
+A: Not under our default rules. Anything that spends money, offers a refund or discount, or makes a commitment is drafted and waits for a person. Built agents do not send or publish unless your written policy allows it.
 
 Q: Will customers know they are talking to AI?
-A: We recommend every customer-facing agent say it is an automated assistant, and agents never claim to be a person. Customers can always ask to reach a human.
+A: We recommend every customer-facing agent say it is an automated assistant, and our agents do not claim to be a person. Customers should always have a way to reach a human.
 
 Q: What data can an agent see?
-A: Only the data its single job requires. Access is set during the Blueprint, preferably on accounts you own, and can be revoked at any time.
+A: Only what its single job requires. Access is set during the Blueprint, preferably on accounts you own, so you can revoke it whenever you want.
 
 Q: What if an agent gets something wrong?
-A: Every action is logged so the issue can be traced, the agent can be paused instantly, and Agent Care includes tuning the agent so the same mistake does not repeat.
+A: A wrong draft gets caught at approval, where you edit or reject it. Runs are logged so the cause can be traced, the agent can be paused, and Agent Care includes tuning.
 
 Q: Do your agents give legal, tax or medical advice?
-A: No. Those topics are set as human-only. Agents can gather information, schedule appointments and organize documents for the professionals who give that advice.
+A: No. Those are human-only. An agent can gather information and organize documents for the professional who gives the advice.
 
 ---
 Source: https://www.myaiagentarmy.com/faq/
 
-## AI Agent Questions, Answered
-Straight answers to the questions people ask us most.
-Build my armyTalk to a human
+## AI Agent Questions, Answered Plainly
+Price, ownership, contract term and approvals, without the runaround.
+Ask my own questionCall 1-800-481-8638
 
-Still have questions?
-If you don't see your question here, ask Rivet in the corner or call a real person at 1-800-481-8638.
+Fast answers
+AI agents start at $1,500 to own or $149 a month plus $500 setup. Built agents draft and you approve. Buy one outright and there is no subscription term. Jump to a topic below.
+The basicsPrices and costsOwnership, term and cancelingBuilding and running itApprovals and safetyAbout us
+Rank | Own it, from | Subscribe-to-Own, from | 
+Scout | $1,500 | $149/mo + $500 setup | 
+Specialist | $3,500 | $299/mo + $1,000 setup | 
+Commander | $7,500 | $599/mo + $1,500 setup | 
 
-Related:
-- Check the contract terms with 15 questions to ask an AI agency.
-- Wondering what a build involves? See custom AI agent development.
-- Wondering about ownership? See own vs rent for AI agents.
+Details on pricing, own vs rent math, custom builds, the build path and approval rules. Read real sample output before you ask us anything.
 
-FAQ
-
-### Frequently asked questions
+### The basics
 
 Q: What is an AI agent?
-A: An AI agent is software with a goal, the tools to act on it and rules about what it may do. Instead of only answering questions like a chatbot, it takes steps such as checking a calendar, booking an appointment, drafting a quote or sending a follow-up, then reports back.
+A: Software with one job, the tools to work on it and rules about what it may do. A chatbot answers questions. An agent reads your inbox, invoices or calendar and prepares the next step for you to approve.
 
 Q: What is an AI agent army?
-A: It is a team of narrow agents, each doing one job, that pass work to each other and to people. Larger teams are coordinated by a Commander Agent that routes work and reports to you.
+A: A team of narrow agents that each handle one job. A Commander agent can collect their reports and list what is waiting for your approval. You can start with one and never need an army.
 
-Q: Can I buy just one or two agents?
-A: Absolutely. Many people start with one agent and add more over time. There is no minimum.
+Q: Which agents are already built?
+A: Seventeen are built and tested on a made-up sample business, including invoice reminders, lead replies, review requests, renewal tracking, a profit and loss builder and site health checks. Each has a sample output you can read.
 
-Q: How many agents can I order?
-A: One agent or hundreds. The Factory takes up to 100 agents per order, and larger armies are planned with you. Franchises and multi-location teams can run thousands of copies of the same agent. Big armies are deployed in waves, starting with the agents that free up the most time with the least risk.
+Q: What does "built to order" mean?
+A: The agent is in our catalog but is not one of the 17 already built. That includes AI receptionists and every other phone agent. We scope it, build it and test it for you before it does any work.
+
+### Prices and costs
 
 Q: How much does an AI agent cost?
-A: Ready-made agents start at $1,500 to own for a Scout, $3,500 for a Specialist and $7,500 for a Commander, or on Subscribe-to-Own from $149, $299 or $599 per month plus a one-time setup fee. Custom-built agents start at $4,000. Squads of five or more get volume pricing.
+A: To own: Scout from $1,500, Specialist from $3,500, Commander from $7,500. Subscribe-to-Own: from $149, $299 or $599 a month, plus $500, $1,000 or $1,500 setup. Custom builds start at $4,000.
 
-Q: Should I choose a ready-made or a custom-built agent?
-A: Choose ready-made when your job matches one of our agent templates, such as answering calls, following up on leads or requesting reviews. It launches faster and costs less. Choose custom when your workflow is unique to your business. Many businesses mix both, and the Blueprint recommends the right mix.
+Q: What are usage costs?
+A: The running fees: AI model use, phone minutes and third-party software. They are billed at cost or run on your own accounts, on top of the agent price. Your Blueprint estimates them for your volume.
 
-Q: Will you reuse my agent for other businesses?
-A: We reuse our general engine and templates, which keeps ready-made agents affordable. We never reuse your data, your settings or anything specific to your business.
+Q: What is Agent Care?
+A: Monitoring, tuning and updates. For owned agents it is optional, from $99 a month per agent, or from 5% of the build price per month on custom builds. It is included with Subscribe-to-Own.
 
-Q: What is the Agent Blueprint?
-A: It is a written plan covering where your hours go, which agents to build first, each agent's job and guardrails, the tools involved, your deployment scope and price, and a timeline. It costs $750 and is credited toward your build if you move forward within 60 days.
+Q: Why is deployment priced separately?
+A: Your inbox, phone system, permissions and data are not the same as the next business's. We scope deployment during the Blueprint and give you the price in writing before work starts.
 
-Q: Do you handle deployment?
-A: Yes, at the level you choose. Done-For-You means we deploy and run your agents, Co-Pilot means your team deploys with our guidance, and Handoff means you receive configured agents with documentation. Deployment is priced after the Blueprint.
+Q: Is there a discount for several agents?
+A: Yes. Build prices have published volume pricing starting at five agents, and monthly rates have their own smaller breaks. The current tiers are on our pricing page, so you can see the math before you ask.
 
-Q: Why can't you quote deployment upfront?
-A: Every business has a different mix of phone systems, CRMs, inboxes, calendars, permissions and data. Pricing it blind would mean either overcharging or cutting corners, so we scope it once we have seen your setup.
-
-Q: Are there ongoing costs?
-A: Usage such as AI model fees, phone minutes and third-party software is billed at cost or runs on your own accounts. Agent Care is optional on Build and Own and included in Subscribe-to-Own.
-
-Q: Will my customers know they are talking to AI?
-A: We recommend customer-facing agents say they are automated assistants. They never pretend to be people, and customers can always reach a human.
-
-Q: Can an agent spend money or make promises?
-A: Only with your approval. Anything that spends money, offers refunds or discounts, or makes a commitment is drafted by the agent and waits for a person to approve it.
-
-Q: What tools can agents connect to?
-A: Common calendars, email, CRMs, phone systems, ecommerce platforms and accounting tools. We confirm every connection in the Blueprint and tell you up front if something cannot connect.
-
-Q: How long does it take to build an agent?
-A: It depends on the agent's rank and the tools involved. A Scout is quicker than a Specialist or Commander. You get a written timeline with your Blueprint.
+### Ownership, term and canceling
 
 Q: Do I own the agent?
-A: Yes. You own your agent's setup, your data and everything it produces, with a permanent license to run it. On custom builds, the custom code written for you is yours outright. With Subscribe-to-Own you subscribe for 2 to 4 years and then have the option to buy the agent out at fair market value.
+A: When you buy it, you own your setup, your data and what the agent produces, with a permanent license to run it. Custom code written for you is yours. We keep our general engine and templates.
 
-Q: Can I use agents for my personal life?
-A: Yes. Personal agents can track bills and renewals, keep a family calendar, research trips and handle life admin, and you approve anything that spends money.
+Q: How long is the Subscribe-to-Own term?
+A: Two to four years, with Agent Care included and an option to buy the agent out at fair market value. You do not own the agent until you buy it out.
+
+Q: Can I cancel?
+A: Subscribe-to-Own is a 2 to 4 year commitment, so ask for the early exit terms in writing before you sign. If you want no subscription term, buy the agent outright. Agent Care on owned agents is optional.
+
+Q: Will you reuse my agent for other businesses?
+A: We reuse our general engine and templates, and may build similar agents for others. We never reuse your data or anything specific to your business, including your prices, wording and rules.
+
+### Building and running it
+
+Q: What is the Agent Blueprint?
+A: A $750 written plan: what to build first, each agent's job and limits, the tools involved, approval rules, deployment scope and price, and a timeline. It is credited toward your build if you move forward within 60 days.
+
+Q: How long does a build take?
+A: It depends on the agent, the tools and how tidy your information is. We do not publish a standard turnaround. You get a written timeline with your Blueprint, before any build work starts.
+
+Q: What tools can agents connect to?
+A: Agents connect to common inboxes, calendars, accounting and customer tools. Exact connections are confirmed in your Blueprint, and you hear about anything that cannot connect before a build starts and before you pay for one.
+
+Q: Can I see it work before I buy?
+A: Yes. Every built agent has a sample report or drafts from a made-up plumbing company. It shows the format and the judgment calls. Your own results will differ with your own data.
+
+### Approvals and safety
+
+Q: Will an agent send messages without asking me?
+A: Built agents draft and wait in an outbox. Nothing goes out on its own unless you set a written policy for a specific kind of message, such as a briefing sent to yourself.
+
+Q: Will my customers know it is AI?
+A: We recommend customer-facing agents say they are automated assistants. Our agents do not pretend to be people, and customers should always have an easy way to reach one when they ask.
 
 Q: Do you guarantee results?
-A: No. Nobody can honestly guarantee results with AI. We promise to treat your business like our own, build agents that do real work, keep humans in charge of what matters and keep improving them.
+A: No. Nobody can honestly guarantee revenue, savings or rankings from AI. We build the agent to the written scope, test it on your cases and keep you in charge of what goes out.
 
-Q: Where are you located?
-A: We are headquartered in Denver, Colorado, and work with businesses all over the world.
+### About us
+
+Q: Who builds the agents?
+A: Eye To Ad Media, headquartered in Denver and building for businesses since 2012. The business has 60 Google reviews with a 5.0 average and is A+ BBB accredited. Its starting prices are public.
+
+Q: Do you only work in Colorado?
+A: No. We are headquartered in Denver and work with businesses anywhere. Prices, the build process and ownership terms are the same wherever you are, and it all starts with a note or a call.
+
+Q: Can I use agents for personal life admin?
+A: Yes, though most of those are built to order. Think bill and renewal tracking, a family calendar or trip research, with you approving anything that spends money or books something in your name.
+
+Your turn
+
+### Tell us the job. Get a straight answer.
+A real person reads it. If an agent is the wrong fix, we'll say so.
+Call 1-800-481-8638
 
 ---
 Source: https://www.myaiagentarmy.com/agents/agent-ready-audit/
@@ -2683,3 +2734,1258 @@ A: Payroll, transfers, loan payments, owner draws, card payments and usage-based
 #### One job off your plate. Start there.
 Send a note or call. A real person answers, and if an agent is the wrong fix we will say so.
 Ask about a spend check Call 1-800-481-8638
+
+---
+Source: https://www.myaiagentarmy.com/agents/ai-visibility/
+
+Who AI recommends
+
+## AI Visibility Tracking: Who Gets Named?
+See whether assistants mention you, who they name instead and what they cite.
+$3,500 to own, from$299/mo + $1,000 setup, from
+Ask about AI visibilityCall 1-800-481-8638See real sample output
+Built & tested A person approves before anything goes out.
+
+AI visibility tracking asks assistants the questions your buyers ask, then records whether you were named, who else was, and which websites were cited. Our AI Visibility agent is a Specialist: own it from $3,500, or Subscribe-to-Own from $299/mo + $1,000 setup.
+
+This is the question of whether AI recommends you. Whether it can read your website is a separate job, handled by the Agent Ready Auditor. A perfectly readable site can still go unmentioned, the same way a clean truck can still be parked where nobody drives.
+
+Step one
+
+### How the question set is built
+
+If you want to track brand mentions in ChatGPT, the questions matter more than the software. Asking "Is Sunrise Plumbing good?" proves nothing, because you handed it the name. Ask what a stranger asks before they have heard of you.
+
+The sample used a made-up business, Sunrise Plumbing (sample), and its questions fell into four patterns:
+
+#### Who is best
+"Who's the best drain cleaning company in Denver?" This is the shopping question.
+
+#### I need it now
+"I need water heater repair in Denver. Who should I call?"
+
+#### Who can I trust
+"Water heater repair near Denver: which companies are most trusted?"
+
+#### What matters to me
+"Which Denver plumbers offer upfront flat-rate pricing?"
+
+You can build your own list the same way. Take your money services, your city and the worries you hear on the first call. The questions sit in a plain file you can edit. The sample capped a run at 12 and said it left one more out, so cut the vanity questions first.
+
+Keep the wording fixed from month to month. If you rewrite the questions every time, you are measuring your editing.
+
+Sample data
+
+### What "mentioned in 6 of 10 answers" means
+
+The run analyzed 10 answers from four engines. Sunrise Plumbing appeared in 6, so the report says 60%. The sample report shows every row.
+
+Engine | Answers checked | Named the business | 
+
+ChatGPT | 4 | 2 | 
+
+Perplexity | 3 | 2 | 
+
+Gemini | 2 | 1 | 
+
+Google AI Mode | 1 | 1 | 
+
+Read the small print before you celebrate. Google AI Mode scored 100% on exactly one answer. The report also shows an average list position of #2.0, which comes from only four answers where the business appeared in a numbered spot.
+
+Ask again and you may get a different list. In January 2026, SparkToro published a test with 600 volunteers and 2,961 responses. For ChatGPT and Google's AI results, two runs of one prompt had less than a 1 in 100 chance of returning the same list of names.
+
+The same research found that how often a name appears, counted over many runs and many prompts, can still be a reasonable measure. Rank position was far shakier. The authors note the work was not peer reviewed, a tracking-tool company took part, and newer models may behave differently.
+
+So ten answers is a first reading. It can tell you "we show up sometimes" or "we never show up." It cannot tell you that moving from 60% to 70% was your doing. That is one extra answer. Look for a direction over several runs with the same questions, and put more weight on repeats than on any single reply. Answers also differ by user and location, and answers pulled through a programming connection may not match what a customer sees in the app.
+
+### One service, four different stories
+
+A single percentage hides where the gaps are. Read the water heater rows from the sample side by side.
+
+Question asked | Engine | What happened to Sunrise | 
+
+Best water heater repair company | ChatGPT | Named third of four | 
+
+Best water heater repair company | Perplexity | Not named; two rivals were | 
+
+Need water heater repair, who should I call | Perplexity | Website linked, name not given in a list | 
+
+Which water heater companies are most trusted | ChatGPT | Not named; three rivals were | 
+
+The same service gets a different result depending on the wording and the engine. That is why one screenshot from a happy afternoon proves little. It also shows where to look first: the "most trusted" question skipped Sunrise entirely, and the report suggests a page that answers it, with service area, how pricing works and an FAQ. It also points to Reddit, which fed some of these answers.
+
+A link without a name deserves its own note. The assistant used the website and still did not tell the reader who it belongs to. Check that your business name sits in the page title, the main heading and the structured data.
+
+Who got named instead
+
+### The competitor report
+
+You list the businesses you want tracked. The report counts how many answers named each one, then divides by all those mentions to get a share.
+
+All four names are made up. The pattern is the useful part. One rival was in 9 of 10 answers, which is hard to write off as luck even in a small run. The report also lists, question by question, who was named when you were not. The bathroom remodel question named Ironpeak and skipped Sunrise. That is a page to fix, with a name on it.
+
+It also counts the websites the answers cited. In the sample: the business's own site 3 times, the top rival's site 3, then BBB, Angi and Yelp twice each, with Reddit and Houzz once.
+
+Now what
+
+### What to do with the result
+
+You see | Do this | Do not do this | 
+
+Missing on a service question | Publish a page that answers it: service, city, how pricing works, area served | Stuff the city name into every sentence | 
+
+Answers cite directories you neglect | Complete those profiles and match your details with a listing check | Join every directory that emails you | 
+
+Your site is cited but your name is not | Put the business name in titles and headings | Assume the link earned you a call | 
+
+A forum shows up as a source | Serve people well and ask customers to mention you when neighbors ask | Post fake recommendations | 
+
+A rival's page is cited repeatedly | Read it and note which buyer questions it answers that yours skips | Copy their words | 
+
+Pick two or three gaps at a time. If you change ten pages, two profiles and your homepage in one week, you will not know which one mattered, and with numbers this small you may not know anyway. Write the date next to each change so the next reading has something to compare with.
+
+Give changes time, rerun the same questions, and compare. No one can promise that an assistant will name you, and we do not. Our post on how AI agents find your business covers the groundwork.
+
+### Try it by hand first
+
+Write down five questions. Ask each in a fresh, signed-out or private chat where the tool allows it. Save the full answer and its links. Mark whether you were named and who was. Repeat on two other days. That takes an hour or so and a spreadsheet.
+
+The agent does the counting part: it reads saved answers, tallies mentions and citations, and drafts the fix list for you to approve. It connects to common tools; exact connections are confirmed in your Blueprint. Any AI usage is billed at cost or on your own accounts. Specialist pricing is on the pricing page.
+
+#### Still curious who gets named instead of you?
+Add the AI Visibility agent to an estimate. The written Blueprint is $750, credited toward the build within 60 days.
+Add it to my estimate
+
+FAQ
+
+### Straight answers
+
+Q: How do I track brand mentions in ChatGPT?
+A: Write the questions buyers ask without using your name, ask each in a fresh chat several times, and record who gets named and which sites are cited. Keep the wording the same so later runs can be compared.
+
+Q: What is AI visibility tracking?
+A: It measures how often AI assistants name your business when asked buyer questions, which competitors appear and which websites the answers cite. It is a trend reading, not a fixed ranking.
+
+Q: Why do AI answers change every time?
+A: Answers vary by run, user, location and product. A January 2026 SparkToro test found less than a 1 in 100 chance that ChatGPT or Google's AI returned the same list twice. Count mentions across many answers.
+
+Q: How is this different from an AI readiness audit?
+A: A readiness audit checks whether AI tools can read and use your website. Visibility tracking checks whether assistants actually recommend you. You can pass the first and still be missing from answers.
+
+Q: Can you guarantee ChatGPT will recommend my business?
+A: No, and no one can. The report shows where you are missing and suggests fixes such as answering a buyer question on your site or completing directory profiles.
+
+Q: How much does AI visibility tracking cost?
+A: It is a Specialist agent: own it from $3,500, or Subscribe-to-Own from $299/mo plus $1,000 setup. AI usage is billed at cost or on your own accounts.
+
+#### One job off your plate. Start there.
+Send a note or call. A real person answers, and if an agent is the wrong fix we will say so.
+Ask about AI visibility Call 1-800-481-8638
+
+---
+Source: https://www.myaiagentarmy.com/agents/commander/
+
+One report on every agent
+
+## AI Agent Orchestration: Who Is Watching the Agents?
+One daily digest of what ran, what broke and what is waiting on you.
+$7,500 to own, from$599/mo + $1,500 setup, from
+Ask about a CommanderCall 1-800-481-8638See real sample output
+Built & tested A person approves before anything goes out.
+
+The Commander agent watches your other AI agents and prepares one daily digest: who ran, what failed, what is waiting for approval and what was sent. It is for businesses running several agents. Own it from $7,500, or Subscribe-to-Own from $599/mo plus $1,500 setup.
+
+Read this before the price scares you or, worse, does not. If you have one or two agents, do not buy a Commander. You can check on two agents the way you check on two employees: by looking.
+
+Honest sizing
+
+### How many agents before it is worth $7,500?
+
+This table is our judgment, not a study. The count matters less than how much it would hurt if one agent quietly stopped.
+
+Agents running | Our advice | Do this instead, or also | 
+
+1 or 2 | Skip it | Read each agent's own output | 
+
+3 or 4 | Usually skip it | Put a ten minute check on the calendar | 
+
+5 to 8 | Price it out | Count how often something sits unseen | 
+
+9 or more | Probably yes | Name a person to own the queue | 
+
+Keep the math in view. At starting prices, $7,500 is the same money as five Scout agents. Owning it with Agent Care at $99/mo comes to $9,876 over two years. Subscribing for the two year minimum comes to $15,876 with setup, with Agent Care included. If your agents are still earning their first wins, buy another working agent before you buy a supervisor.
+
+### Signs you have outgrown checking by hand
+
+You are fine for now
+
+- You can name every agent and what it did yesterday
+
+- Drafts get read the day they appear
+
+- One person handles all approvals without grumbling
+
+Time to look at it
+
+- You found out about a stopped agent from a customer
+
+- Approvals live in several places and some go stale
+
+- Nobody can say for sure whether anything went out this week
+
+One item from the second list is enough to justify the ten minute calendar check today. Two or more, with five or more agents, is when we would price a Commander.
+
+Sample data
+
+### What the daily digest shows
+
+The sample digest is for Sunrise Plumbing (sample), a made-up business, on Thursday, October 15, 2026. Its headline is four numbers.
+
+#### 16 agents on duty
+Each with a status, when it last ran and a one-line result.
+
+#### 0 problems
+No agent reported a failed or missed run that morning.
+
+#### 32 waiting for you
+Drafts and notes, each with an ID, the agent it came from and how long it has waited.
+
+#### 0 sent
+Nothing had gone out since the last digest.
+
+Thirty-two sounds like a lot, so look at where they come from. This is a first run with every agent firing at once.
+
+Below the queue, the status list carries details worth reading. The renewal agent shows "OK" and also says 12 items could not be checked. A setup gaps section names what is not connected yet, such as the email settings needed to send approved recaps. "OK" means it ran. The result line tells you how well.
+
+### Why a team of agents needs a watcher
+
+A person who does not show up gets noticed by 8:15. An agent that does not run makes no noise at all. The review requests simply stop, and three weeks later you wonder why it has been so quiet.
+
+The other failure is the opposite: everything works and the drafts pile up unread. A lead reply approved on Friday for a Monday lead is not much of a reply. A watcher catches both by putting the silence and the pile on one page.
+
+What it does not do: it does not approve anything for you, and it does not make a weak agent better. It tells you where to look. Our operations agents page covers how a Commander fits with the rest of a squad, and the handoffs you want between agents are scoped in your Blueprint.
+
+### When a run is missed or an agent errors
+
+The digest reports missed runs and errors. The sample had none, so we will not show you a staged one. Here is the routine we suggest when the problem count is not zero.
+
+- Read which agent and when. One missed run is a hiccup. The same one twice is a fault.
+
+- Ask what did not happen. Missed lead replies are urgent. A late content draft is not.
+
+- Cover the gap by hand. Answer the leads yourself while it gets fixed.
+
+- Check the usual suspect. A changed password or an expired login is a sensible first thing to rule out.
+
+- Get it repaired and confirm. Do not call it fixed until the next digest shows a clean run.
+
+Watch the watcher. If the digest itself does not arrive, treat that as the alarm. Pick a time you expect it and have one person notice when it is missing.
+
+Who repairs things should be settled up front. Agent Care is included with Subscribe-to-Own and optional for owned agents.
+
+### Approval queue etiquette
+
+A queue is a shared chore, and shared chores go bad without house rules. Borrow these.
+
+- One owner per day. If everyone can approve, everyone assumes someone did.
+
+- Two sittings. Morning and mid-afternoon beats thirty interruptions.
+
+- People before posts. Unhappy customers first, then new leads, then money, then marketing.
+
+- Read before you approve. Approving in bulk without reading is the same as no approval, with extra steps.
+
+- Reject out loud. Rejecting a bad draft is useful. Note why, so the rule gets fixed.
+
+- Clear stale items. A week-old seasonal post should be rejected, not sent late.
+
+- Notes are tasks. "Call Ben Carter about $4,800" is not done when you click it. It is done after the call.
+
+Who may approve what is your call, and the safety page explains the approval rule. A crew lead might clear review requests while only the owner touches money.
+
+Try this order on the sample. The callback note about Tom Alvarez's leak comes first. Then the three lead replies, then the two calls on overdue invoices. The Business Profile posts can wait until the afternoon sitting, since the first one is dated for the next day.
+
+One last habit: once a week, look at what you rejected. If the same kind of draft keeps getting turned down, that agent's rules need adjusting, and that is a fix to request instead of a chore to repeat.
+
+### Where to start if you are not there yet
+
+Start with the job that hurts. A Daily Briefing tells you about your day, and a speed-to-lead agent drafts replies to new inquiries. Add the Commander when keeping track of the agents has become its own small job. When it has, add a Commander to your estimate or check the full price list.
+
+FAQ
+
+### Straight answers
+
+Q: What is AI agent orchestration for a small business?
+A: It means coordinating and supervising several AI agents. Our Commander's core job is supervision: one daily digest showing which agents ran, missed runs and errors, drafts waiting for approval and what was sent.
+
+Q: How much does the Commander agent cost?
+A: Own it from $7,500, or Subscribe-to-Own from $599/mo plus $1,500 setup on a 2 to 4 year term with Agent Care included. Agent Care for an owned agent starts at $99/mo. Usage is billed separately at cost.
+
+Q: How many AI agents do I need before a Commander makes sense?
+A: Our view: skip it with one or two, and usually with three or four. Price it out from about five, especially if a silent failure would cost you leads or money.
+
+Q: Does the Commander approve drafts for me?
+A: No. It gathers what is waiting and shows which agent made it. A person approves or rejects. Nothing is sent automatically unless your own policy allows it.
+
+Q: What happens when an agent misses a run or errors?
+A: The digest reports it, so it does not stay silent. Someone on your team or under your Agent Care plan then follows up. Treat a missing digest as a warning too.
+
+Q: How do I manage multiple AI agents day to day?
+A: Give one person the approval queue each day, clear it at set times, handle customers and money before marketing, read before approving and reject stale drafts.
+
+#### One job off your plate. Start there.
+Send a note or call. A real person answers, and if an agent is the wrong fix we will say so.
+Ask about a Commander Call 1-800-481-8638
+
+---
+Source: https://www.myaiagentarmy.com/agents/content-repurposer/
+
+Write once, reuse carefully
+
+## Content Repurposing AI That Sticks to Your Facts
+One article in. A week of drafts out, built from what you already wrote.
+$3,500 to own, from$299/mo + $1,000 setup, from
+Ask about repurposing contentCall 1-800-481-8638See real sample output
+Built & tested A person approves before anything goes out.
+
+The Content Repurposer is content repurposing AI for businesses that already write something worth reusing. It turns one article into a week of social posts, a newsletter blurb, FAQs and a video script, as drafts. Own it from $3,500, or Subscribe-to-Own from $299/mo + $1,000 setup.
+
+You spent an afternoon on that article about frozen pipes. It got one link on Facebook and then went to live on page three of your blog, next to the post about the company picnic. The thinking is done. What is left is cutting it to fit other places.
+
+One in, several out
+
+### What one article becomes
+
+Piece | Where it goes | Your job before it goes out | 
+
+Social posts for a week | Your social pages | Pick the ones that sound like you | 
+
+Newsletter blurb | Your customer email | Add the link and a subject line | 
+
+FAQs | A service page or the article itself | Keep only questions customers really ask | 
+
+Video script | A phone camera and a willing technician | Read it aloud and cut what trips you | 
+
+Google Business Profile post | Your profile | Add a photo and a button | 
+
+In the sample, run on the made-up Sunrise Plumbing (sample), two articles went in: "How to Keep Your Pipes From Freezing This Winter" (619 words) and "Why Is My Water Heater Making Popping Noises?" (768 words). Each got a pack, saved as a web page and a plain text file, plus one profile post draft. Nothing was posted. See the sample run and the two posts in the drafts waiting for approval.
+
+### Finding a week inside one article
+
+A good article holds several small points. Here is how the frozen pipe material in the sample draft splits into single-idea posts. We wrote this breakdown for this page to show the method; it is not the agent's own pack.
+
+#### Why it happens
+Ice blocks the pipe, water trapped behind it builds pressure, and the pipe splits.
+
+#### Where to look
+Exterior walls, unheated garages, crawl spaces, attics and outdoor hose bibs.
+
+#### One thing to do tonight
+Open cabinet doors under sinks on outside walls so warm air reaches the pipes.
+
+#### The warning sign
+Turn on a faucet and get only a trickle? A pipe may be frozen.
+
+#### When to call
+Cannot find or reach the frozen spot, or the pipe has split: shut off the main and call a plumber.
+
+#### The one to pin
+Shutting the water off quickly is the best way to limit damage from a burst pipe.
+
+#### What makes a good source article
+
+- It answers a question a customer has asked you out loud.
+
+- It states specifics: what to look for, what to do, when to call.
+
+- Its numbers and safety advice are ones you would defend in person.
+
+- It is still true this year.
+
+A vague article makes vague posts. "We take pride in quality service" cannot be cut into anything, because there was nothing in it to begin with.
+
+The rule
+
+### Facts come from your article, nowhere else
+
+The agent may shorten, reorder and reframe. It may not add a price, a statistic, a warranty or a claim your article did not make. If the article does not say how long a repair takes, neither does the post. A closing invitation to contact you is the kind of line added around the facts.
+
+The sample run went the strictest way: the report lists AI-written pieces as "none (extractive)". The text was lifted from the articles. Here is part of the water heater draft:
+
+Sample draft. "If your water heater has started popping, rumbling or crackling, you are not imagining it. The good news is that a noisy water heater is usually not an emergency. In most tank water heaters, popping comes from sediment."
+
+That reads fine. Further down, the same draft jumps from the burner to warning signs to flushing to the anode rod. Every sentence is from the source, and the whole still needs an editor. Lifting text keeps you accurate. It does not make you a good writer by itself, which is why the approval step exists.
+
+It also means a wrong article produces a whole set of wrong posts. The water heater draft says most tank units last about 8 to 12 years. If your experience says otherwise, fix the article first and run it again.
+
+### The editing checklist before you approve
+
+- Check each number against the article, and the article against reality.
+
+- Read the safety lines twice. "Shut off the main water and call a plumber" must survive every trim.
+
+- Make each piece stand alone. A reader has not seen the article. Fix "this" and "that" with no clear meaning.
+
+- Cut the middle. One post, one point. The frozen pipe draft covers several and could be split.
+
+- Check the season. A freeze warning in June looks like the lights are on and nobody is home.
+
+- Match the call to action. The sample ends "Tap the button below to reach us," so make sure there is a button.
+
+- Add your own detail only if you know it firsthand, such as which neighborhoods you see this in most.
+
+- Add a real photo from a job, with permission if a customer's home shows.
+
+### A weekly rhythm that survives a busy season
+
+This is a suggested schedule. Nothing posts on its own.
+
+Day | Task | Rough effort | 
+
+Monday | Read the pack, edit, approve the week | One sitting | 
+
+Tuesday | Profile post goes up | Paste, photo, button | 
+
+Wednesday | Social post: the problem | Paste | 
+
+Thursday | Film the script in one take | A coffee break | 
+
+Friday | Social post: what to do about it | Paste | 
+
+Once a month | Newsletter blurb and FAQ update | Fold into one task | 
+
+One new article every week or two is plenty of raw material. No new article? Take your best old one, update it, and run it again. The sample skips unchanged articles, so it does not hand you the same pack twice by accident.
+
+### What it is not for
+
+It does not come up with your expertise. It also should not be used to stamp out dozens of near-copies for search engines. Google's spam policies name mass-made pages built to move rankings instead of helping people, however they are made. Turning one good article into posts for your own customers is a different activity. Publishing forty city pages with swapped names is the thing to avoid.
+
+If you have no articles yet, start by writing down the answer to the question you got on the phone this week. Three hundred honest words beat a content calendar with nothing in it.
+
+The agent is one of the marketing agents; see the marketing squad. Daily profile posts that are not tied to an article come from the Google Business Profile agent, and AI visibility tracking can show which buyer questions deserve your next article. It connects to common tools; exact connections are confirmed in your Blueprint. Approval rules are on the safety page.
+
+#### Bring one article
+Think of the best thing you have published, then add the Content Repurposer to an estimate.
+Add it to my estimate
+
+FAQ
+
+### Straight answers
+
+Q: How do I turn a blog post into social posts?
+A: Pick one point per post, keep only facts the article states, make each post readable on its own, and end with one clear action. Our agent drafts the set and you edit and approve it.
+
+Q: What does content repurposing AI produce from one article?
+A: Our Content Repurposer produces a week of social posts, a newsletter blurb, FAQs, a video script and a Google Business Profile draft. All are drafts for you to copy into each platform after review.
+
+Q: Will it make things up about my business?
+A: The rule is that facts come only from your source article. In the sample run the text was lifted directly from the articles. You should still check every number, because an error in the article carries over.
+
+Q: Does it post automatically?
+A: No. Drafts wait for your approval, and in the sample you copy each piece into its platform. Nothing is sent automatically unless your own policy allows it.
+
+Q: Is repurposed content bad for SEO?
+A: Reusing your article as posts for customers is ordinary marketing. Mass-producing near-identical pages to move search rankings is what Google's spam policies target, so avoid that.
+
+Q: How much does the Content Repurposer cost?
+A: It is a Specialist agent: own it from $3,500, or Subscribe-to-Own from $299/mo plus $1,000 setup, with Agent Care included.
+
+#### One job off your plate. Start there.
+Send a note or call. A real person answers, and if an agent is the wrong fix we will say so.
+Ask about repurposing content Call 1-800-481-8638
+
+---
+Source: https://www.myaiagentarmy.com/agents/daily-briefing/
+
+Your morning, on one page
+
+## AI Daily Briefing: Read This Before the Truck Starts
+A morning business summary of your calendar, leads and loose ends.
+$1,500 to own, from$149/mo + $500 setup, from
+Ask about daily briefingsCall 1-800-481-8638See real sample output
+Built & tested A person approves before anything goes out.
+
+The Daily Briefing agent prepares a morning email summary of your calendar, schedule conflicts, new leads, customer problems and drafts awaiting your OK. It is built for the person who plans the day. It is a Scout agent. Own it from $1,500, or Subscribe-to-Own from $149/mo plus $500 setup.
+
+Most owners already have this information. It is just spread across a calendar, an inbox and somebody's memory, and it gets assembled at 6:45 a.m. with one thumb while the coffee brews. The briefing does the assembling.
+
+The fastest way to judge it is to take one apart. The sample below is real output for "Sunrise Plumbing (sample)", a made-up business, dated Thursday, October 15, 2026. You can read the whole sample briefing first.
+
+Sample data
+
+### Anatomy of one morning
+
+#### 1. The scoreboard
+
+Four numbers sit at the top: 4 on the calendar, 2 that need you, 3 new leads and 0 drafts to approve. If you read nothing else before the truck starts, you know what kind of day it is.
+
+#### 2. The top three
+
+Next comes a short, ranked list. In the sample it reads: call back Tom Alvarez, who wrote that his sink is still leaking after Tuesday's repair. Fix a double booking. Reply to a new lead, Maria Delgado. An unhappy customer comes first because that one gets worse by lunch.
+
+#### 3. Today's schedule
+
+Then the day in order, with addresses. It includes the all-day note that Van 2 is in the shop, which is the kind of detail that ruins a dispatch plan when nobody remembers it.
+
+#### 4. Emails that move the calendar
+
+Linda Park asked whether Friday's appointment could be rescheduled. The briefing ties her email to the job it affects: the water softener install on Friday, October 16 at 10:00 a.m. An inbox shows you a message. This shows you which slot just became doubtful.
+
+#### 5. Tomorrow's first stop
+
+One line: crew huddle at 7:30 a.m. at the shop. Enough to set an alarm by.
+
+#### 6. The inbox, sorted into piles
+
+Pile | What landed there in the sample | 
+
+Customer issue | Tom Alvarez, still leaking | 
+
+New leads | Water heater form from Maria Delgado, a drain cleaning quote request, a bathroom remodel lead in Denver | 
+
+Scheduling | Linda Park's reschedule request | 
+
+Money | A past due supplier invoice, a payment received, a hosting plan that renews in 7 days | 
+
+Skipped | 1 notification and 3 newsletter or promo emails | 
+
+The last row matters. The briefing says what it left out, by count, so you know mail was set aside and not lost. It also states that nothing in the inbox was changed or marked read.
+
+The catch
+
+### The double booking, up close
+
+The sample calendar had a water heater install for the Jenkins job from 9:00 to 11:00. It also had a kitchen repipe estimate for Okafor from 10:30 to 11:30, across town on South Pearl Street. That is a 30 minute overlap.
+
+Found at 10:25
+
+- The installer is elbow deep in a water heater
+
+- The estimate customer is waiting at home
+
+- Someone apologizes by text from a crawl space
+
+Found before breakfast
+
+- You send a second person to the estimate
+
+- Or you call Okafor and move it to the afternoon
+
+- Either way, the customer hears it early
+
+The agent flags the overlap. It does not move appointments. It may be that two different people have those jobs and all is well. You know your crew, so you decide.
+
+### What it reads, and what it cannot see
+
+A briefing is only as good as what feeds it. The sample draws on these.
+
+#### Your calendar
+Appointments, times, addresses and all-day notes. A job that lives only on a whiteboard will not show up.
+
+#### Your inbox
+Customer emails, website form notices, bills and payment notices. That is where the lead and money piles come from.
+
+#### The approval queue
+A count of drafts from your other agents that are waiting on a person. In this sample the count was zero.
+
+It does not hear phone calls or read a sticky note on the dash. If leads arrive by phone and nobody logs them, they will be missing. The agent connects to common tools; exact connections are confirmed in your Blueprint, our written plan.
+
+### What belongs in a briefing, and what is noise
+
+A briefing that lists everything is just a second inbox. We use one test for each item: would you do something different today because you know it? Run your own list through these questions.
+
+- Is there a clock on it? A reschedule request for tomorrow goes in. A vendor's spring catalog does not.
+
+- Is a person waiting? Unanswered customers and new leads go near the top.
+
+- Is money at risk? A past due bill or a renewal in 7 days earns a line. A routine receipt can be one line lower down.
+
+- Can anyone act on it today? If not, save it for a weekly review.
+
+- Would you miss it if it vanished? After two weeks, cut whatever you keep skipping.
+
+Keep the top list at three. Once a top list holds nine things, it has stopped ranking them. Everything else can sit below in its pile.
+
+Write down two or three customers or senders that should always surface, and the ones that never should. That short note is the most useful thing you can bring to setup.
+
+### When it arrives, and who gets it
+
+The sample was generated at 1:06 a.m. Mountain time, so it was sitting there before anyone woke up. Your send time is set during the build. Pick the moment you actually plan the day, which for many trades is before the first truck leaves.
+
+Timing has a tradeoff. An email built overnight will not know about the message that came in at 6:50. Built later, it is fresher but you have less time to fix a conflict.
+
+Think about readers too. The sample greets Sam, the owner. Money lines may not belong in a crew lead's copy, so say who sees what. Approval rights and recipients are settled in your Blueprint, and the safety page explains how approvals work.
+
+### Price, and who can skip it
+
+If your day is three repeat jobs and one inbox you finish by 7 a.m., you do not need this. Your calendar app's daily agenda is enough. The agent earns its keep when the day's facts live in more than one place and missing one costs a customer.
+
+If you also run agents that draft replies or reminders, the draft count gives you a reason to open the queue each morning. With several of them, look at the Commander agent, which reports on the agents themselves. The briefing reports on your day.
+
+#### Put it on an estimate
+Add the Daily Briefing in the Factory and see its starting price next to anything else you are considering.
+Add the Daily Briefing
+
+Compare tiers on the pricing page, or see the rest of the operations agents. New leads in your briefing that sit too long are a separate job, covered by the speed-to-lead agent.
+
+FAQ
+
+### Straight answers
+
+Q: What is in an AI daily briefing for a business owner?
+A: The sample shows four headline counts, a top three list, today's schedule with addresses, double bookings, emails that affect the calendar, tomorrow's first stop, and new mail grouped into customer issues, leads, scheduling and money.
+
+Q: How much does the Daily Briefing agent cost?
+A: It is a Scout agent. Own it from $1,500, or Subscribe-to-Own from $149/mo plus $500 setup on a 2 to 4 year term with Agent Care included. Usage is billed at cost or runs on your accounts.
+
+Q: Can it catch a double booking?
+A: Yes, when both jobs are on the calendar it reads. In the sample it flagged a water heater install from 9:00 to 11:00 overlapping a 10:30 estimate. It flags the clash and leaves rescheduling to you.
+
+Q: Does the briefing change or delete my email?
+A: The sample states that nothing in the inbox was changed or marked read. It lists how many notifications and promo emails it skipped, so you know they were set aside.
+
+Q: What time does the morning email arrive?
+A: Your send time is set during the build. The sample was generated at 1:06 a.m. Mountain time so it was ready before the day started. Later times are fresher but leave less room to fix conflicts.
+
+Q: Which apps does it connect to?
+A: It reads a calendar and an inbox, and counts drafts waiting from your other agents. It connects to common tools, and exact connections are confirmed in your Agent Blueprint, a $750 written plan credited toward the build within 60 days.
+
+#### One job off your plate. Start there.
+Send a note or call. A real person answers, and if an agent is the wrong fix we will say so.
+Ask about daily briefings Call 1-800-481-8638
+
+---
+Source: https://www.myaiagentarmy.com/agents/desktop-organizer/
+
+Ask first, then tidy
+
+## AI File Organizer That Shows You the Plan First
+It lists every move and the reason. Files stay put until you approve.
+$1,500 to own, from$149/mo + $500 setup, from
+Ask about file cleanupCall 1-800-481-8638See real sample output
+Built & tested A person approves before anything goes out.
+
+The Desktop Organizer is an AI file organizer that sorts a messy Desktop and Downloads folder. It shows you a plan first and moves nothing until you approve it, and moves can be undone. It is a Scout agent: own it from $1,500, or $149/mo plus $500 setup.
+
+Somewhere on your computer is a file called "final estimate v2 REAL one.docx". It is sitting next to three screenshots of a text message and an installer you ran once. No judgment. We have all been that desktop.
+
+The rule
+
+### Plan first, move second
+
+Software that shuffles your files without asking is how a ten minute cleanup becomes an afternoon of hunting. So the order is fixed.
+
+The sample plan says it in plain words: nothing has been moved yet. The plan has an ID number, and approval applies to that plan. The sample is a made-up desktop for "Sunrise Plumbing (sample)", filled with tiny stand-in files, so ignore the byte sizes and look at the decisions.
+
+#### 32 loose items
+What the scan found sitting on the desktop on October 15, 2026.
+
+#### 27 moves planned
+Each one listed by file name, destination folder and the reason.
+
+#### 0 moved
+The count before approval. 5 items were marked to stay where they are.
+
+### Every move comes with a reason
+
+You should be able to disagree with a plan, and you cannot disagree with a mystery. Here are a few lines from the sample.
+
+File | Goes to | Reason given | 
+
+W-9 Sunrise Plumbing.pdf | Receipts & Invoices | Name looks like a receipt, invoice, bill or tax form | 
+
+Snip_2026-09-30_quote-form.png | Screenshots | Screenshot | 
+
+job-costing-2026.xlsx | Spreadsheets | .xlsx file | 
+
+ZoomInstaller.exe | Installers (safe to delete?) | Installer, 95 days old | 
+
+mystery-file.xyz | Other | .xyz file | 
+
+Notice the limits. It sorts mostly by file name and type. A receipt saved as "scan0042.jpg" would not announce itself as a receipt. It also does not know that two Smith bathroom documents belong to the same job: both go to Documents. If you want folders by customer or job, raise that during setup so we can say what is practical.
+
+### What it leaves alone
+
+Some files are better off untouched, and the plan lists them so you know they were seen.
+
+- Hidden and system files. Your computer put them there for its own reasons.
+
+- Downloads still in progress. Moving a half-finished file is a good way to end up with half a file.
+
+- Anything changed in the last 60 minutes. In the sample, "notes-today.txt" stayed put because somebody was probably still using it.
+
+- Folders. "Old Projects" was left as it was. Moving folders is a setting you have to turn on.
+
+Nothing is ever deleted. Duplicates and old installers go to review folders. Throwing them out is your job, on purpose.
+
+One privacy note: file contents are read only to spot exact duplicates.
+
+### Before your first run
+
+Spend ten minutes on three things. Confirm your backup ran recently. Close any files you are working in. Drag anything that must stay on the desktop, such as the dispatcher's daily sheet, into a folder, since the sample setting leaves folders where they are. Then run the plan. A first plan is usually the longest one, so read it when you are not also answering the phone.
+
+### Duplicates, the careful way
+
+Two files can share a name and differ inside, or differ in name and be identical. The organizer compares a fingerprint of each file's contents (a SHA-256 hash). Only exact copies count.
+
+The sample found two: "Invoice_Ferguson_88213 (1).pdf" and "van-wrap-mockup copy.jpg". The oldest copy stays as the original and the extra goes to "Duplicates (review)". A lightly edited version of an estimate is not an exact copy, so both stay in the plan as separate files. That is the safe mistake to make. Open the review folder, glance, then delete if you agree.
+
+### Undo, and why you should still back up
+
+If you approve a plan and hate it, the moves can be reversed. Undo puts files back. It is not a backup, and it will not save you from a dead drive or a file you deleted yourself afterward. Keep your usual backup running. If you have none, fix that before you organize anything.
+
+Also check anything that depends on a file's location first. A spreadsheet that links to another file on the desktop, or a shortcut your office manager relies on, can break when its target moves.
+
+### A folder scheme you can copy today
+
+You do not need us for this part. This is our suggestion for a small service business, separate from the sample's folder names.
+
+Folder | What goes in | Clean it | 
+
+01 Inbox | Anything you have not decided about | Weekly | 
+
+02 Jobs | One folder per job: "2026-10 Smith bathroom" | When the job closes | 
+
+03 Money | Receipts, invoices, statements, by year | Monthly | 
+
+04 Company | Licenses, insurance, W-9, handbook | At renewal time | 
+
+05 Marketing | Photos, mockups, sales decks | Quarterly | 
+
+99 Archive | Finished work you must keep | Yearly | 
+
+The numbers keep the folders in the same order on every computer. Name files with the date first, year then month then day, and they sort themselves. Ask your CPA how long to keep money records. This is not tax advice.
+
+### How to read a plan in five minutes
+
+Do not proofread all of it with equal care. Start where a mistake would cost you.
+
+- Money and tax files first. Check that bank statements, invoices and the W-9 are headed where you would look for them.
+
+- Customer lists next. The sample files "customer-list-export.csv" under Spreadsheets. Ask whether a file like that should sit on a desktop at all.
+
+- The Other folder. Anything it could not place deserves one look.
+
+- Review folders. Confirm the duplicates and old installers before you delete any of them yourself.
+
+- Approve or hold. If one move looks wrong, do not approve until you have sorted out why. Nothing moves while you think.
+
+After a few rounds you will know which corrections keep coming up. Those are your setup notes: a file that should always stay, or a name pattern that means something special at your shop.
+
+### Is it worth paying for?
+
+Honestly, for one tidy person with one computer, no. Use the table above and a Friday afternoon. It makes sense when the pile comes back every week, when several kinds of files land in Downloads daily, or when you want the sorting to happen on a schedule with a person approving each plan.
+
+The price is from $1,500 to own, with optional Agent Care from $99/mo, or from $149/mo plus setup on a 2 to 4 year term. Which computers and folders it covers is confirmed in your Blueprint. See how ownership and subscription compare, read about approvals and guardrails, or add the Desktop Organizer to an estimate. If the real mess is recurring charges and renewals buried in those files, the Spend Leak Finder and Renewal Sentinel are aimed at that.
+
+FAQ
+
+### Straight answers
+
+Q: Can AI organize desktop files automatically?
+A: Yes, within a rule: it scans, writes a plan of each move and reason, and waits. Files move only after you approve. The moves can be undone, and the agent never deletes anything.
+
+Q: How much does the Desktop Organizer cost?
+A: It is a Scout agent. Own it from $1,500, or Subscribe-to-Own from $149/mo plus $500 setup on a 2 to 4 year term with Agent Care included. Agent Care for an owned agent starts at $99/mo and is optional.
+
+Q: What does it do with duplicate files?
+A: It finds exact copies by comparing a fingerprint of each file's contents. The oldest stays as the original and extra copies move to a review folder. Nothing is deleted, so you decide what goes.
+
+Q: Which files will it not touch?
+A: In the sample it left hidden and system files, an unfinished download, a file changed in the last 60 minutes and a folder. Moving folders is a setting you must turn on.
+
+Q: Can I undo the file moves?
+A: Yes, approved moves can be reversed. Undo is not a backup, though. It will not recover from a failed drive or a file you deleted afterward, so keep your normal backup running.
+
+Q: Does it read what is in my files?
+A: The sample report says file contents are only read to spot exact duplicates. Sorting decisions in the sample were based on things like file names, file types and how old an installer was.
+
+#### One job off your plate. Start there.
+Send a note or call. A real person answers, and if an agent is the wrong fix we will say so.
+Ask about file cleanup Call 1-800-481-8638
+
+---
+Source: https://www.myaiagentarmy.com/agents/listing-consistency/
+
+One business, one story
+
+## Business Listing Consistency, Fixed in Order
+Find where your name, address, phone and hours disagree, and what to type instead.
+$1,500 to own, from$149/mo + $500 setup, from
+Ask about listing checksCall 1-800-481-8638See real sample output
+Built & tested A person approves before anything goes out.
+
+A listing consistency check compares your business name, address, phone, website and hours across your own site and online directories, then lists what disagrees and what to type instead. Our agent is a Scout: own it from $1,500, or Subscribe-to-Own from $149/mo + $500 setup.
+
+Listings rot. You move suites, change a number, try a call-tracking line, shorten Friday. You update the two places you remember. The other ten keep telling people the old story with total confidence.
+
+Sample data
+
+### Seven conflicts hiding in one business
+
+The sample checked 12 sources for "Sunrise Plumbing", a made-up business. It scored 80 out of 100, with 7 conflicts and 1 missing listing. A score of 80 sounds like a solid B until you read what is inside it. The full sample report has the grid.
+
+Conflict type | What the sample found | What a customer experiences | 
+
+Different phone number | Apple Maps, and the hidden markup on the website itself | Calls a line you may not answer | 
+
+Old address | BBB showed a street on West Colfax instead of Main | Drives to the wrong place | 
+
+Extra suite number | Bing added "Ste 200" | Looks for a door that does not exist | 
+
+ZIP typo | Nextdoor had 80240 for 80204 | Map pin or distance may be off | 
+
+Old or longer name | Facebook added "& Heating" | Wonders if it is the same company | 
+
+Wrong hours | Nextdoor showed 8 to 5 instead of 7 to 6 | Thinks you are closed when you are open | 
+
+The report also flags blank hours and website fields, and a Yellow Pages listing that was never created. A blank is not a conflict, but it leaves someone else to guess.
+
+Formatting is forgiven. "St" and "Street" count as a match, and so do two ways of punctuating a phone number. You will not spend a Saturday chasing periods.
+
+### Why wrong hours cost visits
+
+Take the Nextdoor line. The business is open 7:00 to 6:00. The listing says 8:00 to 5:00. A neighbor with a leaking water heater looks at 7:15 a.m., sees "opens at 8," and calls the next plumber. At 5:30 p.m. the same thing happens in reverse. That is two hours of every weekday when you are paying people to be available and telling the public you are not.
+
+The opposite mistake is worse for your reputation. If a listing says you are open on a day you are closed, someone makes the trip and finds a locked door. You never see the lost job in any report. You may see the review.
+
+Holiday check. Before each holiday, set special hours on your main map profiles. Then confirm your regular hours did not get overwritten.
+
+Which ones matter
+
+### Not every directory deserves your Tuesday
+
+#### First: what you control
+Your website's visible text, tap-to-call links and structured data (the facts written in code for machines).
+
+#### Next: maps and big names
+Google Business Profile, Apple Maps, Bing Places and Yelp. The sample score weighs these and your site more heavily.
+
+#### Then: the rest you are on
+Facebook, BBB, Angi, Nextdoor, Yellow Pages and any trade directory your buyers really use.
+
+The sample's most awkward finding was on the company's own website. The visible number was right. The structured data held a different one. No person would notice by looking, and software reading the page might repeat it.
+
+### What Google asks for
+
+Google's help pages say businesses with complete and accurate information are more likely to appear in local results, and hours are on the list of details to fill in. Local ranking rests mainly on relevance, distance and popularity, so clean listings are a floor and not a magic trick.
+
+Its guidelines for representing your business add useful rules:
+
+- Use your real-world name, the one on your signs and that customers know. Do not pad it with keywords.
+
+- List regular hours that customers can count on.
+
+- Use a phone number you directly control that reaches that location, local where possible.
+
+- Suite numbers are fine when real. If you have one, show it everywhere. If you do not, remove it.
+
+### A fix order that saves rework
+
+- Write down the truth. One name, one address, one phone, one web address, one set of hours. Get the owner to sign off.
+
+- Fix your own website, including the structured data. Directories and software may read it.
+
+- Fix wrong phone numbers, then wrong addresses. These send people nowhere.
+
+- Fix hours.
+
+- Fix names, then fill blank fields.
+
+- Claim missing listings that your customers would check.
+
+- Look again in a few weeks. Some sites take days or weeks to show a change.
+
+If a tracking number is on purpose, note it in your record so nobody "fixes" it by accident. Keep the login for every listing in one place. Half the pain of this job is discovering that the account belongs to an employee who left in 2021.
+
+### Your one-page record
+
+Every fix points back to a single record of what is true. Here is the one from the sample. Copy the left column and fill in yours.
+
+Field | Sample entry | Settle this before you type it | 
+
+Name | Sunrise Plumbing | With or without "Inc." or "& Heating"? | 
+
+Address | 123 Main St, Denver, CO 80204 | Is there a real suite number? | 
+
+Phone | (303) 555-0142 | Which number should strangers call? | 
+
+Website | https://www.example.com | With "www" or without? | 
+
+Hours | Mon-Fri 7:00 AM - 6:00 PM | What happens on Saturday and holidays? | 
+
+Run a fresh check after a move, a new phone system, a rebrand or a change of hours. Those are the days listings split in two. Also check after hiring anyone to "handle your listings," so you know what you started with.
+
+Some findings need judgment. The sample report says to check which set of hours is current before changing anything, and it marks Yelp's old "http" web address as an optional tidy-up. Not every line is an emergency. A wrong phone number is. A missing "s" in a web address can wait for a slow afternoon.
+
+### What the agent does, and what stays with you
+
+The agent
+
+- Compares each source with your official details
+
+- Ranks fixes by importance
+
+- Shows the exact text to enter
+
+- Scores the set so you can see change between runs
+
+A person
+
+- Makes the edits in each site's dashboard
+
+- Verifies ownership when a site asks
+
+- Decides which details are current
+
+Most directories offer no public way for software to update a listing, so we do not pretend it happens by itself. The results are also only as fresh as the listing data the check was given. It connects to common tools; exact connections are confirmed in your Blueprint.
+
+Your profile also needs regular posts and photos, which is the Google Business Profile agent's job. To see whether assistants cite these directories when they name businesses, use AI visibility tracking. For the website itself, there is weekly site health.
+
+Prices and terms are on the pricing page.
+
+#### One source of truth, checked
+Put the Listing Consistency agent on an estimate and see what owning it looks like next to a monthly plan.
+Add it to my estimate
+
+FAQ
+
+### Straight answers
+
+Q: What is a NAP consistency check?
+A: NAP stands for name, address and phone. The check compares those details, plus website and hours, across your site and directories, then lists conflicts and missing listings with the correct text to enter.
+
+Q: Which business listings matter most?
+A: Start with your own website, including its structured data, then Google Business Profile, Apple Maps, Bing Places and Yelp. After that, fix the directories your customers really use, such as Facebook, BBB, Angi or Nextdoor.
+
+Q: Do small formatting differences matter?
+A: Our check treats them as matches. 'St' and 'Street', or two ways of punctuating a phone number, count as the same. A different number, street, suite, name or set of hours is flagged.
+
+Q: Can the agent update my listings automatically?
+A: No. Most directories offer no public way for software to edit a listing. The agent gives you a ranked fix list with the exact text, and a person makes the changes in each dashboard.
+
+Q: How long do listing changes take to show?
+A: It varies by site and can take days to weeks. Run the check again after a few weeks to confirm each correction stuck.
+
+Q: How much does a listing consistency agent cost?
+A: It is a Scout agent: own it from $1,500, or Subscribe-to-Own from $149/mo plus $500 setup on a 2 to 4 year term, with Agent Care included.
+
+#### One job off your plate. Start there.
+Send a note or call. A real person answers, and if an agent is the wrong fix we will say so.
+Ask about listing checks Call 1-800-481-8638
+
+---
+Source: https://www.myaiagentarmy.com/agents/meeting-to-actions/
+
+Who said they would
+
+## AI Meeting Action Items, With the Receipts
+Meeting notes to tasks, each with the exact words behind it.
+$3,500 to own, from$299/mo + $1,000 setup, from
+Ask about meeting follow-upsCall 1-800-481-8638See real sample output
+Built & tested A person approves before anything goes out.
+
+The Meeting to Actions agent reads a meeting transcript or typed notes and returns tasks with owners, due dates and the exact words behind each one, plus a recap email draft. It is a Specialist agent. Own it from $3,500, or Subscribe-to-Own from $299/mo plus $1,000 setup.
+
+Every team has had this meeting. Everyone agrees, everyone leaves, and next week somebody asks who was supposed to order the parts. Silence. The dog looks away.
+
+In our sample run for Sunrise Plumbing (sample), a made-up business, three meetings produced 16 action items, 5 decisions and 3 open questions. The sources were a weekly ops meeting, a crew huddle and a supplier call, saved as three different file types (.vtt, .md and .txt). All 16 items were added to a task list.
+
+Sample data
+
+### How a sentence turns into a task
+
+The agent listens for the ways people commit each other to things: "I'll", "can you", "by Friday". It pulls out who, what and when, then keeps the quote so you can check it.
+
+What was said | Owner | Due date it set | 
+
+"I'll pay the Ferguson invoice by end of day" | Maria Lopez | Tue Oct 13 | 
+
+"Luis, can you take van two to Mile High Fleet on Thursday" | Luis Ortega | Thu Oct 15 | 
+
+"I'll have them in the vans by next Monday" (review cards) | Maria Lopez | Mon Oct 19 | 
+
+"by next Wednesday so you can plan stock" (forecast) | Sam | Wed Oct 21 | 
+
+"I'll get the credit application to you by end of week" | Kelly Nguyen | Fri Oct 16 | 
+
+"Next Monday" only means something if you know when it was said. In the sample, the meeting date came from the file name, so name your files with the date in them. It is a dull habit that pays off.
+
+The agent also noticed one item that was already finished, the confirmation of a water heater install, and marked it "already done" instead of handing Maria a chore twice.
+
+### Decisions and open questions get their own lists
+
+A decision is not a task, and mixing them is how a task list turns into meeting minutes nobody reads. The sample keeps them apart.
+
+- Decisions. "Callbacks on our own work are free. No trip charge for warranty visits." Also an approved $640 brake repair on Van 2, and keeping the trip charge at 89 dollars through the winter.
+
+- Open questions. "Should we offer a winterization package this year, and what should it include?" And whether the city permit for the Okafor repipe is approved yet.
+
+Read the open questions at the top of your next meeting. That takes two minutes and stops the same question from surviving until spring. The decisions are worth keeping for the day somebody says, "Since when are callbacks free?" Since Wednesday, and here is the line.
+
+### What happens to the mushy stuff
+
+Real meetings are not tidy. Here is how the sample treated the soft spots, because this is where you should look first.
+
+#### Nobody named
+"We need to ask every customer before we leave the job." The owner became "Team" and the date reads "not set". Ask what? The review part showed up under decisions, so read both lists together.
+
+#### A maybe
+Kelly said, "I'll have to check with my manager on that one." It was logged as Kelly's task to check, with no due date. The question about holding prices stayed listed as open.
+
+#### A judgment call
+Sam said "we need to get the fall maintenance mailer out," and the task went to Maria Lopez with an October 30 date. The quote shown is Sam's, so confirm Maria really has it.
+
+This is pattern matching on how people talk. It is a strong first pass, not a perfect one. Plan on a few minutes to fix owners and dates before anything goes out. A blank date is better than an invented one, but someone still has to fill it.
+
+Each row in the report carries its quote, and transcript files with timestamps show the time too. To settle "I never said that," you check the line instead of replaying the whole meeting.
+
+Make it easier on the software and your crew. End each meeting by saying names and days out loud: "Andre, photos to Maria tonight." Clear talk makes clear tasks, with or without an agent.
+
+### The recap email draft
+
+Each meeting gets its own recap, held as a draft until a person approves it. In the sample, the two internal meetings had drafts addressed to Andre, Luis, Maria and the owner. The supplier call draft went only to the owner, because there was no email on file for Kelly Nguyen. The report said so and explained how to add her.
+
+Read the supplier recap twice before adding an outside address. Internal notes about pricing or your manager's opinion of the pricing do not belong in a vendor's inbox. Nothing is sent on its own unless your own policy allows it, as described under guardrails.
+
+Before you press record
+
+### Recording consent, the basics
+
+The agent works from typed notes too, so you never have to record. If you do, check the law first. The Reporters Committee recording guide explains that federal law sets a one-party standard: someone who is in the conversation can record it. States can be stricter.
+
+Rule, per that guide (checked December 2026) | States | 
+
+Primarily all-party consent | California, Delaware, Florida, Illinois, Maryland, Massachusetts, Michigan (at least for recorders not in the conversation), Montana, New Hampshire, Pennsylvania, Washington | 
+
+All-party in person, one-party by phone | Missouri, Oregon | 
+
+All-party by phone, one-party in person | Connecticut, Nevada | 
+
+All-party only in particularly private places | Hawaii, Maine | 
+
+When people join from different states, the guide advises assuming the stricter law applies. The easy habit works everywhere: say you are recording, get a yes, and offer to take notes instead. This is general information, not legal advice. Ask an attorney about your situation.
+
+### When a $10 to $30 note app is enough
+
+Plenty of meeting note apps record, transcribe and summarize for a monthly fee. For example, Otter.ai lists its Business plan at $19.99 per user per month on annual billing (checked December 2026). If that solves your problem, buy that. We mean it.
+
+A note app is probably enough
+
+- You mainly want a searchable record of calls
+
+- One or two people attend and remember their own tasks
+
+- The app's summary and task list already fit how you work
+
+The agent is worth a look
+
+- Notes come from mixed places, including typed huddle notes
+
+- Tasks need to land in your own task list with names and dates
+
+- You want to own the setup and control what gets sent
+
+The price gap is real. Our Specialist price buys a setup shaped to your names, files and task list, plus Agent Care if you subscribe. It connects to common tools; exact connections are confirmed in your Blueprint. It does not join video calls for you in this sample: it reads the files you give it.
+
+A fair test costs nothing. Take last week's meeting, write down every promise from memory, then check the notes. If the two lists match, keep doing what you do. If they do not, add Meeting to Actions to an estimate or compare the tiers and prices. Tasks with due dates can also show up in the wider picture from the Commander agent when you run several agents, and the Daily Briefing covers the morning side.
+
+FAQ
+
+### Straight answers
+
+Q: How does AI turn meeting notes into tasks?
+A: It looks for commitments such as "I'll", "can you" and "by Friday", fills in an owner and due date, and attaches the exact words. A person reviews the list, fixes anything wrong and approves the recap email.
+
+Q: What does the Meeting to Actions agent cost?
+A: It is a Specialist agent: own it from $3,500, or Subscribe-to-Own from $299/mo plus $1,000 setup on a 2 to 4 year term with Agent Care included. Usage is billed at cost or runs on your accounts.
+
+Q: What happens if nobody is named or no date is said?
+A: In the sample, an item with no named person was assigned to "Team" and its due date read "not set". Unresolved questions were listed separately. You fill the gaps before sending the recap.
+
+Q: Is it legal to record a business meeting?
+A: It depends on where participants are. Federal law allows recording with one party's consent, while states such as California and Florida generally require everyone's. Announce the recording and get a yes. This is not legal advice.
+
+Q: Is a meeting note app enough instead?
+A: Often, yes. If you mainly want transcripts and summaries, a monthly app can do it. The agent fits when notes come from mixed sources, tasks need to reach your own list, and you want to own the setup.
+
+Q: Does it send the recap automatically?
+A: No. Recaps wait as drafts for approval, and nothing goes out on its own unless your own policy allows it. In the sample, a supplier with no email on file was flagged and left off.
+
+#### One job off your plate. Start there.
+Send a note or call. A real person answers, and if an agent is the wrong fix we will say so.
+Ask about meeting follow-ups Call 1-800-481-8638
+
+---
+Source: https://www.myaiagentarmy.com/agents/site-health/
+
+Weekly website check
+
+## Website Health Monitoring in Plain English
+A weekly list of what broke, what is missing and what changed on your site.
+$1,500 to own, from$149/mo + $500 setup, from
+Ask about site healthCall 1-800-481-8638See real sample output
+Built & tested A person approves before anything goes out.
+
+The Site Health agent crawls your website each week, scores it, lists what is broken or missing, and tells you what changed since the last run. It is a Scout agent: own it from $1,500, or Subscribe-to-Own from $149/mo + $500 setup. It reports. You decide what gets fixed.
+
+Most broken things on a small business website break quietly. A service page gets renamed, an old link still points at the former address, and nobody on your team clicks it because they already know your phone number. A stranger with a backed-up sewer line does not.
+
+The figures on this page come from a sample run on "Sunrise Plumbing (sample)", a made-up business. Open the full sample report to check them.
+
+What it checks
+
+### Each check, in customer terms
+
+An SEO report talks about crawl budget. You care whether someone can find the page, trust it and call. Here is the weekly list read that way.
+
+Check | Why a customer cares | In the sample | 
+
+Broken internal links | They click a service and hit a dead end | Sewer line repair page returned "not found" from the home page | 
+
+Sitemap pages that error | Search tools are pointed at a page that is gone | The financing page was listed and returned an error | 
+
+Canonical tag (which address is the "real" one) | The page they need may be passed over for another | Drain cleaning pointed to leak repair | 
+
+Repeated page titles | Two results look the same, so they guess | Drain cleaning and leak repair shared one title | 
+
+Missing meta description | You lose your chance to suggest the search preview text | Leak repair had none | 
+
+Missing main heading | They cannot tell at a glance they are in the right place | About and bathroom remodel pages | 
+
+Images without alt text | People using screen readers hear nothing useful | Three images on two pages | 
+
+Noindex and sitemap gaps | A page you want found may never show up in search | Service area page was left out of the sitemap | 
+
+It also watches for slow pages. Speed is measured from where the check runs, so treat it as a smoke alarm and not as what a customer on a weak phone signal sees. The sample did not test links that lead to other websites; that is a setting you can turn on.
+
+Two of these have plain backing from Google. It says it uses links to find new pages, and that the title is often the main thing people use to pick a result.
+
+Sample data
+
+### A score of 61, and where the points went
+
+#### 1 critical problem
+The broken sewer line link. It costs 10 points and goes to the top of the list.
+
+#### 6 warnings
+Canonical, shared title, missing description, two missing headings and a sitemap error. 4 points each.
+
+#### 5 notices
+Small items such as alt text. 1 point each.
+
+The math is short enough to do on a napkin. Start at 100. Take off 10 for the critical item, 24 for the warnings and 5 for the notices. That leaves 61, across 12 pages checked. Caps keep one repeated mistake from sinking the whole score. The number tracks your own progress. It does not predict where you will rank.
+
+One notice was the privacy page set to stay out of search. The report says that is fine for private pages. A good check tells you when to leave something alone.
+
+Week two and after
+
+### What the change report catches
+
+A one-time audit is a photo. The weekly run is closer to a walk around the truck every Monday. The sample was a first run, so it saved 12 issues as the starting point. Later runs show what is new and what got fixed.
+
+That matters because new problems usually follow ordinary work. These are the kinds of events the comparison is there to surface:
+
+- Someone deletes an old promotion page that other pages still link to.
+
+- A new service page is made by copying an old one, title and all.
+
+- A plugin or theme update drops your main heading or starts loading it with scripts.
+
+- A "hide from search" setting used during a redesign never gets switched back.
+
+When a line shows up as new, ask one question: what did we change last week? The answer is usually in someone's memory for about that long.
+
+### What to do with the list
+
+A report nobody acts on is a very organized way to stay broken. Sort it in this order.
+
+Order | Fix | Who usually does it | 
+
+Today | Anything that stops a visitor: dead links to services, error pages | Whoever can edit the site | 
+
+This week | Titles, headings, descriptions and canonical tags on money pages | Web person, with your wording | 
+
+This month | Alt text and sitemap gaps | Anyone with a login and patience | 
+
+Never, if on purpose | Pages you meant to keep out of search | Note it and move on | 
+
+### A 10-minute check you can do today
+
+Use your phone, on mobile data, as if you had never seen your own site.
+
+- Tap every item in the menu. Any error page or blank screen goes on the list.
+
+- Tap each service link on the home page. Buttons and pictures count too.
+
+- Send yourself a test request through your own contact form and confirm it arrives. Do this one yourself; it is your inbox that has to get it.
+
+- Tap your phone number. It should open the dialer with the right digits.
+
+- Search your business name plus a service. Do your results have different titles?
+
+- Read the first screen of three service pages. Does a heading say what and where?
+
+- Open yoursite.com/sitemap.xml. Pick five addresses and make sure each loads.
+
+- Visit a made-up address on your site. The error page should offer a way home and a phone number.
+
+If you find two or more problems in eight steps, check the rest of the site. You only sampled it.
+
+### What it does not do
+
+It does
+
+- Read your pages and list problems by severity
+
+- Say which page, what is wrong and how to fix it
+
+- Keep last run's list so changes stand out
+
+It does not
+
+- Edit, publish or delete anything on your site
+
+- Promise rankings or traffic
+
+- Judge whether your prices or photos persuade anyone
+
+- Test how your form delivers mail
+
+The fixes go to whoever looks after your website. The report is written so you can forward it without translating. If nobody owns that job, we can scope the work in a written plan. Read how approvals and guardrails work.
+
+### Which check do you need?
+
+Site Health asks whether the site works. The Agent Ready Auditor asks whether AI tools can read and act on it. The Listing Consistency agent looks away from your site, at what directories say about you. If you only buy one and your site changes often, start here.
+
+It connects to common tools; exact connections are confirmed in your Blueprint. Owned agents can add optional Agent Care from $99/mo, and Subscribe-to-Own includes it. See pricing and owning compared with renting.
+
+#### Put the weekly check on an estimate
+Add the Site Health agent in the Factory and see the numbers next to any other agents you are weighing.
+Add it to my estimate
+
+FAQ
+
+### Straight answers
+
+Q: What is website health monitoring?
+A: It is a repeated check of your website for problems such as broken links, missing titles and headings, sitemap errors and slow pages. Our Site Health agent runs weekly, scores the site and shows what changed since the last run.
+
+Q: How much does broken link monitoring cost for a small business?
+A: Our Site Health agent is a Scout: own it from $1,500, or Subscribe-to-Own from $149/mo plus $500 setup on a 2 to 4 year term with Agent Care included. Optional Agent Care for owned agents starts at $99/mo.
+
+Q: Does the agent fix my website?
+A: No. It reports each problem with the page, the details and a suggested fix. It does not edit, publish or delete anything. You or whoever looks after your site makes the changes.
+
+Q: What does the health score mean?
+A: It starts at 100 and subtracts points for critical problems, warnings and notices, with caps per kind. The sample business scored 61. Use it to track your own progress. It is not a ranking prediction.
+
+Q: Does it check links to other websites?
+A: It can. Outbound link checking is a setting, and it was off in the sample run, which noted one outbound link left unchecked. Internal links on your own site are checked.
+
+Q: Will a better score get me ranked higher?
+A: Nobody can promise that. Fixing broken links, titles and headings helps people and search tools read your site, but it does not guarantee rankings or traffic.
+
+#### One job off your plate. Start there.
+Send a note or call. A real person answers, and if an agent is the wrong fix we will say so.
+Ask about site health Call 1-800-481-8638

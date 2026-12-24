@@ -281,6 +281,18 @@ document.querySelectorAll("form[data-lead]").forEach(function(f){
   });
 });
 
+/* ---------- Phone: call / quote bar after the first screen ---------- */
+(function(){
+  if(/^\/(contact|factory)\//.test(location.pathname)||!window.matchMedia)return;
+  var start=document.getElementById("start"),b=document.createElement("div");b.className="mbar";b.setAttribute("role","region");b.setAttribute("aria-label","Quick contact");
+  var c=document.createElement("a");c.href="tel:+18004818638";c.className="mbar__c";c.textContent="Call";
+  var q=document.createElement("a");q.href=start?"#start":"/contact/";q.className="mbar__q";q.textContent=start?"Get a straight answer":"Talk to a real person";
+  b.appendChild(c);b.appendChild(q);document.body.appendChild(b);
+  var on=false;function chk(){var y=window.scrollY>520,near=false;if(start){var r=start.getBoundingClientRect();near=r.top<window.innerHeight&&r.bottom>0;}
+    var show=y&&!near;if(show!==on){on=show;b.classList.toggle("on",on);document.body.classList.toggle("has-mbar",on);}}
+  window.addEventListener("scroll",chk,{passive:true});chk();
+})();
+
 /* ---------- Year ---------- */
 document.querySelectorAll("[data-year]").forEach(function(y){y.textContent=new Date().getFullYear()});
 })();

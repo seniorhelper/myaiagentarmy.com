@@ -661,3 +661,19 @@ body.navopen .rv,body.navopen .fac-mob{display:none}
 .tbl--wide{min-width:820px}
 .tbl small{color:var(--muted)}
 .cta-band p a{color:#fff}
+
+/* ---------- Dec 23 2026 ---------- */
+.mbar{display:none}
+@media (max-width:760px){
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:60;display:grid;grid-template-columns:1fr 1.7fr;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px));background:#fff;border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(18,23,51,.08);transform:translateY(110%);transition:transform .25s}
+.mbar.on{transform:none}
+.mbar a{display:flex;align-items:center;justify-content:center;min-height:46px;border-radius:10px;font:700 .98rem/1 var(--f-ui);text-decoration:none}
+.mbar__c{border:2px solid var(--indigo);color:var(--indigo-d);background:#fff}
+.mbar__q{background:var(--indigo);color:#fff}
+body.has-mbar .rv{bottom:74px}
+body.has-mbar{padding-bottom:64px}
+}
+@media (prefers-reduced-motion:reduce){.mbar{transition:none}}
+.cta-band .chips a{color:var(--indigo-d)}
+.card.proof .res{color:var(--ink-2)}
+.status-t td:last-child{white-space:nowrap}

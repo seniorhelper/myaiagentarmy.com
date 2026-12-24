@@ -3,7 +3,7 @@
 "use strict";
 var M=window.MAA;if(!M)return;var SQ=M.SQ,RM=M.RM;
 var MISSIONS={
- calls:{chip:"Answer my missed calls",biz:"Sunrise Plumbing (sample)",prompt:"Answer my missed calls and book the jobs",
+ calls:{chip:"Answer my missed calls",biz:"Sample · phone agents are built to order",prompt:"Answer my missed calls and book the jobs",
   agents:[["AI Receptionist","receptionist"],["Appointment Setter","receptionist"],["Daily Briefing","operations"]],
   steps:[[0,"phone","Call at 12:14 PM from a new customer. Answered in your business name."],[0,"chat","Water heater leaking. Collected name, address and urgency with your intake script."],[1,"calendar","Checked your calendar. Found 3 open windows tomorrow."],[1,"mail","Drafted a confirmation text for the 8 to 10 AM window."]],
   approve:{t:"Send this confirmation?",items:["Text to caller: “You’re booked tomorrow 8–10 AM with Sunrise Plumbing. Reply C to confirm.”"]},

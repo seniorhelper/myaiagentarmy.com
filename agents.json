@@ -2,7 +2,7 @@
  "name": "My AI Agent Army agent catalog",
  "provider": "My AI Agent Army by Eye To Ad Media",
  "url": "https://www.myaiagentarmy.com/",
- "updated": "2026-12-21",
+ "updated": "2026-12-23",
  "currency": "USD",
  "price_note": "Starting prices. own = one-time build; monthly + setup = Subscribe-to-Own (2-4 year term, Agent Care included, buyout option). Deployment is scoped after the Agent Blueprint. Usage is billed at cost or runs on the client's accounts.",
  "agent_blueprint_usd": 750,
@@ -285,7 +285,7 @@
     "monthly": 149,
     "setup": 500
    },
-   "page": "https://www.myaiagentarmy.com/agents/marketing/",
+   "page": "https://www.myaiagentarmy.com/agents/site-health/",
    "sample_output": "https://www.myaiagentarmy.com/samples/site-health/"
   },
   {
@@ -315,7 +315,7 @@
     "monthly": 299,
     "setup": 1000
    },
-   "page": "https://www.myaiagentarmy.com/agents/marketing/",
+   "page": "https://www.myaiagentarmy.com/agents/ai-visibility/",
    "sample_output": "https://www.myaiagentarmy.com/samples/ai-visibility/"
   },
   {
@@ -330,7 +330,7 @@
     "monthly": 149,
     "setup": 500
    },
-   "page": "https://www.myaiagentarmy.com/agents/marketing/",
+   "page": "https://www.myaiagentarmy.com/agents/listing-consistency/",
    "sample_output": "https://www.myaiagentarmy.com/samples/listing-consistency/"
   },
   {
@@ -345,7 +345,7 @@
     "monthly": 299,
     "setup": 1000
    },
-   "page": "https://www.myaiagentarmy.com/agents/marketing/",
+   "page": "https://www.myaiagentarmy.com/agents/content-repurposer/",
    "sample_output": "https://www.myaiagentarmy.com/samples/content-repurposer/"
   },
   {
@@ -416,7 +416,7 @@
     "monthly": 149,
     "setup": 500
    },
-   "page": "https://www.myaiagentarmy.com/agents/operations/",
+   "page": "https://www.myaiagentarmy.com/agents/daily-briefing/",
    "sample_output": "https://www.myaiagentarmy.com/samples/daily-briefing/"
   },
   {
@@ -431,7 +431,7 @@
     "monthly": 299,
     "setup": 1000
    },
-   "page": "https://www.myaiagentarmy.com/agents/operations/",
+   "page": "https://www.myaiagentarmy.com/agents/meeting-to-actions/",
    "sample_output": "https://www.myaiagentarmy.com/samples/meeting-to-actions/"
   },
   {
@@ -446,7 +446,7 @@
     "monthly": 149,
     "setup": 500
    },
-   "page": "https://www.myaiagentarmy.com/agents/operations/",
+   "page": "https://www.myaiagentarmy.com/agents/desktop-organizer/",
    "sample_output": "https://www.myaiagentarmy.com/samples/desktop-organizer/"
   },
   {
@@ -461,7 +461,7 @@
     "monthly": 599,
     "setup": 1500
    },
-   "page": "https://www.myaiagentarmy.com/agents/operations/",
+   "page": "https://www.myaiagentarmy.com/agents/commander/",
    "sample_output": "https://www.myaiagentarmy.com/samples/commander/"
   },
   {
