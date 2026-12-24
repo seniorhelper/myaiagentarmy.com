@@ -27,6 +27,9 @@
 <script src="/assets/ga.js?v=3" defer></script>
 <link rel="alternate" type="application/rss+xml" title="My AI Agent Army Field Manual" href="/feed.xml">
 <link rel="alternate" type="application/json" title="Agent catalog and prices" href="/agents.json">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/install.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -81,7 +84,7 @@
 
 <p>Every big AI company now runs more than one bot, and each does a different job. Mixing them up is the most common mistake we see. Blocking the "AI" bot your IT person read about may hide you from the answers you wanted.</p>
 
-<div class="tbl-wrap"><table class="tbl">
+<div class="tbl-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
 <thead><tr><th>Company</th><th>Bot</th><th>Job</th><th>What the company's documentation says</th></tr></thead>
 <tbody>
 <tr><td>OpenAI</td><td>OAI-SearchBot</td><td>Search</td><td>Allowing it helps your site appear in ChatGPT search results. Opted-out sites will not appear in those answers, though they can still show as navigational links.</td></tr>
@@ -107,7 +110,7 @@
 
 <p>We cannot point to a published study showing how much plain text helps. We do have a worked example. The agent-ready auditor is one of the 17 agents we have built and tested, and its <a href="/samples/agent-ready-auditor/">real sample report</a> on "Sunrise Plumbing (sample)," a made-up business, scored it 58 out of 100. The sample data is useful because it shows what gets checked and how heavily:</p>
 
-<div class="tbl-wrap"><table class="tbl">
+<div class="tbl-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
 <thead><tr><th>Category (sample data)</th><th>Weight</th><th>Sample score</th></tr></thead>
 <tbody>
 <tr><td>AI crawler access</td><td>25%</td><td>32 out of 100</td></tr>
@@ -168,7 +171,7 @@
 
 <p>Here is our grading. "Proven" means a primary source or study says so. "Likely" means it follows from how the systems are described, but we found no study. "Unproven" means the evidence points the other way or is missing.</p>
 
-<div class="tbl-wrap"><table class="tbl">
+<div class="tbl-wrap" tabindex="0" role="region" aria-label="Scrollable table"><table class="tbl">
 <thead><tr><th>Claim</th><th>Grade</th><th>Why</th></tr></thead>
 <tbody>
 <tr><td>Allowing OAI-SearchBot is needed to appear in ChatGPT search answers</td><td>Proven</td><td>OpenAI's documentation says opted-out sites will not appear, apart from navigational links.</td></tr>
@@ -234,6 +237,7 @@
 </div>
 <div class="ftr__bot"><span>© <span data-year>2026</span> Eye To Ad Media. All rights reserved.</span><span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/for-ai-agents/">For AI agents</a></span><span>Prices are starting points and may change. No AI results are guaranteed.</span></div>
 </div>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 <div class="heart"><a href="https://www.eyetoad.com/" target="_blank" rel="noopener nofollow"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.5-9.3C1 7.9 3.3 4.5 6.8 4.5c2 0 3.6 1.1 5.2 3 1.6-1.9 3.2-3 5.2-3 3.5 0 5.8 3.4 4.3 7.2C19.5 16.4 12 21 12 21z"/></svg>Need a website?</a></div>
 <script src="/assets/site.js?v=3" defer></script>

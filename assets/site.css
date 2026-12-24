@@ -677,3 +677,4 @@ body.has-mbar{padding-bottom:64px}
 .cta-band .chips a{color:var(--indigo-d)}
 .card.proof .res{color:var(--ink-2)}
 .status-t td:last-child{white-space:nowrap}
+.mc__step b{color:color-mix(in srgb,var(--c) 75%,#000)}.plan__badge{background:#c43a1e}.plan__badge[style]{background:#0f766e !important}.tier--commander{color:#b0390a}
